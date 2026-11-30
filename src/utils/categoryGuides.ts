@@ -88,6 +88,7 @@ export const CATEGORY_GUIDES: Record<CategoryId, CategoryGuide> = {
     hsChapters: 'HS Chapters 07, 10 & 12 (0713.20, 1001.91, 1005.90, 1201.90, 1214.90)',
     featuredLinks: [
       { label: 'Sortex Kabuli Chana (42/44–75/80)', href: '/products/kabuli-chana/' },
+      { label: 'Assorted Mix Pulses', href: '/products/mix-pulses/' },
       { label: '100% Non-GMO Yellow Soybean', href: '/products/soybean/' },
       { label: 'Indian Guar Seeds', href: '/products/guar-seeds/' },
     ],
