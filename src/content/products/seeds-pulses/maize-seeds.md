@@ -4,9 +4,9 @@ slug: "maize-seeds"
 category: "seeds-pulses"
 shortDescription: "Cleaned yellow maize kernels for poultry feed, starch extraction, and certified hybrid sowing."
 description: "Sourced from high-yielding non-GMO cultivation zones in Madhya Pradesh and Bihar, our Yellow Maize is thoroughly dried, aspirated, and screened. Possesses high metabolizable energy, balanced amino acid profiles, and low moisture, making it ideal for animal feed mills, wet corn milling, and certified seed multiplication."
-image: "https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=1000&q=80"
+image: "/images/products/yellow-maize-seeds.webp"
 gallery:
-  - "https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=1000&q=80"
+  - "/images/products/yellow-maize-seeds.webp"
 hsCode: "1005.90.00"
 tradeType: "both"
 origin: "India (Bihar / Karnataka / Andhra Pradesh)"
@@ -25,5 +25,5 @@ seo:
   description: "B2B exporter of clean Indian yellow maize seeds and grains. Non-GMO, low aflatoxin specifications for animal feed and industrial starch production."
 ---
 
-### Aflatoxin-Tested Quality
+## Aflatoxin-Tested Quality
 Stringently monitored during drying and storage to ensure strict compliance with international limits for animal nutrition and human consumption.

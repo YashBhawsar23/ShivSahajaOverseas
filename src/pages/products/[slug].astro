@@ -140,6 +140,7 @@ const whatsappUrl = `https://wa.me/${defaultPhone}?text=${encodeURIComponent(waM
             mainImage={data.image}
             gallery={data.gallery}
             productName={data.name}
+            categoryName={categoryInfo?.name}
           />
 
           <!-- Desktop Sticky Quotation CTA -->
@@ -157,7 +158,7 @@ const whatsappUrl = `https://wa.me/${defaultPhone}?text=${encodeURIComponent(waM
           <ProductDetails product={product} />
 
           <!-- Rendered Markdown Body (Processing, Harvest & Agronomy Logistics) -->
-          <div class="bg-white p-5 sm:p-7 rounded-2xl border border-[#E8E5DC] shadow-sm prose prose-slate max-w-none prose-headings:font-bold prose-headings:text-[#102C50] prose-a:text-[#102C50] prose-a:underline hover:prose-a:text-[#B69A63]">
+          <div class="bg-white p-5 sm:p-7 rounded-2xl border border-[#E8E5DC] shadow-sm prose prose-slate max-w-none prose-headings:font-bold prose-headings:text-[#102C50] prose-h2:text-lg prose-h2:mt-2 prose-h2:mb-3 prose-a:text-[#102C50] prose-a:underline hover:prose-a:text-[#B69A63]">
             <div class="not-prose inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[10px] font-bold bg-[#B69A63]/15 text-[#91753C] uppercase tracking-wider mb-2">
               Commodity Insights & Logistics
             </div>

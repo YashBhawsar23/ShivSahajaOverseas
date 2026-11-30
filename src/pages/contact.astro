@@ -9,10 +9,12 @@ const allProducts = await getAllProducts();
 
 const organizationSchema = {
   '@context': 'https://schema.org',
-  '@type': 'Organization',
+  '@type': ['Corporation', 'WholesaleStore'],
   name: SITE_CONFIG.legalName,
   url: SITE_CONFIG.siteUrl,
+  logo: `${SITE_CONFIG.siteUrl}/images/og-banner.jpg`,
   email: SITE_CONFIG.contact.email,
+  telephone: SITE_CONFIG.contact.phone,
   address: getPostalAddressSchema(),
 };
 
@@ -37,7 +39,7 @@ const breadcrumbSchema = {
 ---
 
 <BaseLayout
-  title="Contact Trade Desk & Request Quotation"
+  title="Request Export Quote & Contact Desk"
   description="Connect with Shivsahaja Overseas trade desk. Request formal B2B price quotations, CIF/FOB freight rates, and product specs for Indian agro commodities."
 >
   <JsonLd slot="head" schema={organizationSchema} />
@@ -57,7 +59,7 @@ const breadcrumbSchema = {
           Commercial Sourcing &bull; International Enquiries
         </span>
 
-        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
           Request a Commercial <span class="text-[#B69A63]">Price Quotation</span>
         </h1>
 
@@ -110,8 +112,22 @@ const breadcrumbSchema = {
                 </div>
                 <div>
                   <span class="block font-bold text-[#102C50]">Corporate Trade Email:</span>
-                  <a href="mailto:enquiry@shivsahajaoverseas.com" class="text-[#B69A63] hover:underline font-semibold break-all">
+                  <a href="mailto:enquiry@shivsahajaoverseas.com" class="text-[#91753C] hover:underline font-semibold break-all">
                     enquiry@shivsahajaoverseas.com
+                  </a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <div class="w-8 h-8 rounded-lg bg-[#102C50]/10 text-[#102C50] flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="block font-bold text-[#102C50]">Trade Desk Phone / WhatsApp:</span>
+                  <a href={SITE_CONFIG.contact.phoneHref} class="text-[#102C50] hover:text-[#91753C] hover:underline font-semibold">
+                    {SITE_CONFIG.contact.phoneDisplay}
                   </a>
                 </div>
               </div>

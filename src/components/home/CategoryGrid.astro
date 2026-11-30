@@ -2,23 +2,28 @@
 import Container from '../common/Container.astro';
 import SectionHeader from '../common/SectionHeader.astro';
 import { categories, getAllProducts } from '../../utils/products';
+import { getImageDimensions } from '../../utils/imageDimensions';
 
 const allProducts = await getAllProducts();
 
 const categoryImages: Record<string, string> = {
-  fruits: 'https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=800&q=80',
+  fruits: '/images/products/cavendish-banana.webp',
   vegetables: '/images/products/onion.webp',
-  spices: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=800&q=80',
+  spices: '/images/gallery/sortex-spices-processing.webp',
   'seeds-pulses': '/images/products/soybean.webp',
-  'grains-flour': 'https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=800&q=80',
+  'grains-flour': '/images/products/indian-milling-wheat.webp',
   cotton: '/images/products/bengal-deshi-cotton.webp',
 };
 
-const enrichedCategories = categories.map((cat) => ({
-  ...cat,
-  count: allProducts.filter((p) => p.data.category === cat.id).length,
-  image: categoryImages[cat.id] || '/images/about-produce.jpg',
-}));
+const enrichedCategories = categories.map((cat) => {
+  const image = categoryImages[cat.id] || '/images/about-produce.webp';
+  return {
+    ...cat,
+    count: allProducts.filter((p) => p.data.category === cat.id).length,
+    image,
+    dims: getImageDimensions(image),
+  };
+});
 ---
 
 <section class="py-16 sm:py-20 bg-[#F8F7F3] border-b border-[#E8E5DC]" aria-label="Product Categories">
@@ -42,8 +47,8 @@ const enrichedCategories = categories.map((cat) => ({
           <!-- Background Image with Zoom -->
           <img
             src={cat.image}
-            alt={cat.name}
-            width="800" height="600" loading="lazy"
+            alt={`${cat.name} - Indian agricultural export category`}
+            width={cat.dims.width} height={cat.dims.height} loading="lazy"
             decoding="async"
             class="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-700 ease-out"
           />

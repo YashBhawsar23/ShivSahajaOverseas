@@ -7,10 +7,12 @@ import Button from '../common/Button.astro';
   <!-- Background Image with Directional Gradient Overlay -->
   <div class="absolute inset-0 z-0">
     <img
-      src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=2000&q=80"
-      alt="Global maritime container port and cargo ship"
+      src="/images/hero/indian-port-export-logistics-1024.webp"
+      srcset="/images/hero/indian-port-export-logistics-640.webp 640w, /images/hero/indian-port-export-logistics-1024.webp 1024w, /images/hero/indian-port-export-logistics-1600.webp 1600w"
+      sizes="100vw"
+      alt="Deepwater Indian maritime container terminal and international cargo ship logistics"
       class="w-full h-full object-cover object-center opacity-55 filter brightness-95 contrast-115"
-      width="2000" height="1333" fetchpriority="high" loading="eager"
+      width="1600" height="1066" fetchpriority="high" loading="eager" decoding="async"
     />
     <!-- Directional Asymmetric Gradient: Solid Navy on Left for text readability, Translucent on Right for maritime visibility -->
     <div class="absolute inset-0 bg-gradient-to-r from-[#102C50] via-[#102C50]/85 to-[#102C50]/35 lg:via-[#102C50]/75 lg:to-transparent"></div>
@@ -33,7 +35,7 @@ import Button from '../common/Button.astro';
       </div>
 
       <!-- Main Headline -->
-      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12]">
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.12]">
         Connecting Global Markets Through Trusted Trade
       </h1>
 

@@ -72,7 +72,7 @@ const { variant = 'topbar', class: className = '' } = Astro.props;
       <div class="flex items-center gap-2">
         <span class="text-base">🌐</span>
         <div>
-          <h4 class="text-xs font-bold text-white uppercase tracking-wider">Google Translate</h4>
+          <p class="text-xs font-bold text-white uppercase tracking-wider">Google Translate</p>
           <p class="text-[10px] text-slate-400">130+ Global Languages Available</p>
         </div>
       </div>
@@ -241,6 +241,7 @@ const { variant = 'topbar', class: className = '' } = Astro.props;
       if (!triggerBtn || !modal) return;
 
       function openModal() {
+        (window as any).loadGoogleTranslate?.();
         modal?.classList.remove('hidden');
         triggerBtn?.setAttribute('aria-expanded', 'true');
         chevron?.classList.add('rotate-180');

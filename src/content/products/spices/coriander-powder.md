@@ -21,8 +21,8 @@ moq: "1 x 20ft FCL Container (15 MT)"
 featured: false
 seo:
   title: "Coriander Powder Exporter India | Pure Ground Dhaniya Spice"
-  description: "High essential oil coriander powder exported globally by Shivsahaja Overseas. Stringent microbial compliance and Sortex cleaned origin."
+  description: "High essential oil coriander powder exported globally by Shivsahaja Overseas. Spices Board aligned, microbial tested and Sortex-cleaned origin."
 ---
 
-### Quality Assurance
+## Quality Assurance
 Cryogenically milled at low temperatures to prevent heat degradation of delicate volatile aromatics.

@@ -45,7 +45,7 @@ const breadcrumbSchema = {
 ---
 
 <BaseLayout
-  title="Product Catalogue | Indian Agro Commodities & Cotton"
+  title="Indian Export Products Catalogue | Shivsahaja Overseas"
   description="Browse Shivsahaja Overseas complete export catalogue: fresh Indian fruits and vegetables, pure spices, non-GMO pulses, food grains, and raw cotton."
 >
   <JsonLd slot="head" schema={breadcrumbSchema} />
@@ -66,7 +66,7 @@ const breadcrumbSchema = {
           Data-Driven B2B Trade Catalogue
         </span>
 
-        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
           {enableImport ? 'Export & Import' : 'Global Export'} <span class="text-[#B69A63]">Commodity Directory</span>
         </h1>
 
@@ -89,6 +89,7 @@ const breadcrumbSchema = {
       <ProductFilterBar />
 
       <!-- Complete Product Grid -->
+      <h2 class="sr-only">All Agricultural Export Commodities</h2>
       <ProductGrid products={allProducts} />
 
       <!-- Sourcing Assistance Card -->
@@ -96,9 +97,9 @@ const breadcrumbSchema = {
         <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-[#102C50] text-[#CBB482] uppercase tracking-wider">
           Custom Sourcing Requisitions
         </div>
-        <h3 class="text-2xl font-bold text-[#102C50]">
+        <h2 class="text-2xl font-bold text-[#102C50]">
           Require a Specific Commodity, Mesh Size, or Origin?
-        </h3>
+        </h2>
         <p class="text-sm text-slate-600 max-w-xl mx-auto leading-relaxed">
           Through our extensive network of farmgate mandis, ginning plants, and cold storages across western and central India, we fulfill customized bulk orders tailored to your exact chemical and physical parameters.
         </p>

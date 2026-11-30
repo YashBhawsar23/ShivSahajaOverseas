@@ -1,6 +1,7 @@
 ---
 import Container from '../common/Container.astro';
 import SectionHeader from '../common/SectionHeader.astro';
+import JsonLd from '../seo/JsonLd.astro';
 
 const faqs = [
   {
@@ -28,8 +29,22 @@ const faqs = [
     a: 'Standard containerized shipments typically dispatch within 7 to 14 business days from financial instrument establishment. For fresh perishable commodities (bananas, pomegranates, chillies), shipments are scheduled within 48 to 72 hours of harvest via cold-chain reefer routing.',
   },
 ];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.a,
+    },
+  })),
+};
 ---
 
+<JsonLd schema={faqSchema} />
 <section class="py-20 bg-white border-b border-[#E8E5DC]" aria-label="Frequently Asked Questions">
   <Container size="lg">
     <SectionHeader

@@ -4,9 +4,9 @@ slug: "wheat-grain"
 category: "grains-flour"
 shortDescription: "Golden, hard milling wheat and premium Sharbati wheat grains with high protein and superior gluten strength."
 description: "Sourced from the fertile alluvial soil plains of Madhya Pradesh and Punjab, our Milling Wheat is characterized by bold, lustrous amber kernels with high test weight and exceptional falling numbers. Perfectly suited for commercial roller flour mills producing bread flour, atta, semolina, and pasta."
-image: "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=1000&q=80"
+image: "/images/products/indian-milling-wheat.webp"
 gallery:
-  - "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=1000&q=80"
+  - "/images/products/indian-milling-wheat.webp"
 hsCode: "1001.99.10"
 tradeType: "both"
 origin: "India (Madhya Pradesh / Punjab / Haryana)"
@@ -22,8 +22,8 @@ moq: "1 x 20ft FCL Container (24 MT) or Bulk Vessel"
 featured: true
 seo:
   title: "Indian Milling Wheat Exporter | Sharbati & Hard Amber Wheat"
-  description: "Export high-protein Indian milling wheat. Cleaned, machine-graded grains with high falling number for international flour mills."
+  description: "Export high-protein Indian milling wheat and Sharbati grain. Machine-cleaned amber kernels with high falling number for international flour mills."
 ---
 
-### Superior Bread & Bakery Flour Properties
+## Superior Bread & Bakery Flour Properties
 Our wheat is tested for wet gluten, dry gluten, sedimentation value, and alpha-amylase activity to satisfy demanding international millers.

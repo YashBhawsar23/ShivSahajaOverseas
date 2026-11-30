@@ -1,9 +1,11 @@
 ---
 import { SITE_CONFIG } from '../config/site';
 
+export const prerender = false;
+
 // When import operations are disabled, redirect to the primary Global Trade hub
 if (!SITE_CONFIG.features.enableImport) {
-  const fallbackUrl = SITE_CONFIG.features.enableGlobalTrade ? '/trade' : '/';
+  const fallbackUrl = SITE_CONFIG.features.enableGlobalTrade ? '/trade/' : '/';
   return Astro.redirect(fallbackUrl, 302);
 }
 ---

@@ -25,5 +25,5 @@ seo:
   description: "Exporting premium purity red chilli powder directly from Guntur spice hubs. Zero adulteration, laboratory certified for international food processors."
 ---
 
-### Natural Pungency & Color
+## Natural Pungency & Color
 Sourced from audited farmer collectives with integrated pest management (IPM) to meet stringent EU, USFDA, and GCC food safety specifications.

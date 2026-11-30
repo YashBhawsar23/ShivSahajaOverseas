@@ -21,8 +21,8 @@ moq: "1 x 40ft Reefer Container (24 - 26 MT)"
 featured: false
 seo:
   title: "Fresh Indian Ginger Exporter | Washed Ginger Rhizomes Supply"
-  description: "Exporting high-gingerol fresh and dried ginger from India. Plump washed rhizomes packed in export cartons for global food distributors."
+  description: "Exporting high-gingerol fresh and dried ginger from India. Plump washed rhizomes packed in 10kg export cartons for global food distributors."
 ---
 
-### Superior Gingerol Concentration
+## Superior Gingerol Concentration
 Selected for minimal root fibers and optimal moisture balance, maintaining freshness for up to 45 days at +12°C to +14°C.

@@ -20,9 +20,9 @@ packaging: "5kg, 10kg, 20kg, 25kg red leno mesh bags"
 moq: "1 x 40ft Reefer Container (28 - 29 MT)"
 featured: true
 seo:
-  title: "Nashik Red Onion Exporter India | Fresh Indian Onions in Bulk"
-  description: "Exporting fresh Nashik red onions worldwide. Shipped in 40ft reefer containers in 45mm+, 55mm+ sizes with guaranteed freshness."
+  title: "Nashik Red Onion Exporter India | Bulk Export Onions"
+  description: "Exporting fresh cured Nashik red onions worldwide in 40ft reefer containers. Graded in 45mm+ and 55mm+ sizes in ventilated mesh leno bags."
 ---
 
-### Reefer Container Logistics
+## Reefer Container Logistics
 Cooled at +1°C to +3°C with controlled relative humidity (65-70%) to prevent sprouting and fungal formation across long voyages to GCC, Southeast Asia, and Europe.

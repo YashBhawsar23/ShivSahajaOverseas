@@ -5,6 +5,8 @@ import SectionHeader from '../components/common/SectionHeader.astro';
 import Button from '../components/common/Button.astro';
 import { SITE_CONFIG } from '../config/site';
 
+export const prerender = false;
+
 // When the Global Trade page is disabled, redirect cleanly to the homepage
 if (!SITE_CONFIG.features.enableGlobalTrade) {
   return Astro.redirect('/', 302);
@@ -136,7 +138,7 @@ const tradeMetrics = [
           Institutional Global Supply Operations
         </div>
         
-        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.15]">
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.15]">
           Connecting Indian Agriculture to <span class="text-[#B69A63]">Global Markets</span>
         </h1>
         

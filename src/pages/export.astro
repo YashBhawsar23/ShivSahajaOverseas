@@ -1,7 +1,9 @@
 ---
 import { SITE_CONFIG } from '../config/site';
 
+export const prerender = false;
+
 // Redirect /export -> /trade when enabled, or temporarily to / when Global Trade is disabled
-const targetUrl = SITE_CONFIG.features.enableGlobalTrade ? '/trade' : '/';
+const targetUrl = SITE_CONFIG.features.enableGlobalTrade ? '/trade/' : '/';
 return Astro.redirect(targetUrl, SITE_CONFIG.features.enableGlobalTrade ? 301 : 302);
 ---

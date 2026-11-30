@@ -21,9 +21,9 @@ packaging: "25kg / 50kg Kraft paper bags with food-grade LDPE liner"
 moq: "1 x 20ft FCL Container (18 MT)"
 featured: true
 seo:
-  title: "High Curcumin Indian Turmeric Powder Exporter | Haldi B2B Supply"
-  description: "Exporting high curcumin Indian turmeric powder. Ethically sourced from Nizamabad and Salem, laboratory tested for utmost purity."
+  title: "High Curcumin Turmeric Powder Exporter | Haldi B2B Supply"
+  description: "Exporting high-curcumin Indian turmeric powder from Salem and Nizamabad. FSSAI & Spices Board tested for vibrant color and natural curcumin purity."
 ---
 
-### Natural Therapeutic & Culinary Value
+## Natural Therapeutic & Culinary Value
 We verify curcuminoid profiles via HPLC testing, ensuring authentic nutritional potency and radiant color for food processors and nutraceutical brands.

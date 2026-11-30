@@ -24,5 +24,5 @@ seo:
   description: "Source export-quality seasonal Indian Badam (Banganapalli) mangoes directly with Shivsahaja Overseas. APEDA certified packhouse grading with fast logistics."
 ---
 
-### Phytosanitary Protocol
+## Phytosanitary Protocol
 Processed through government-approved irradiation or vapor-heat treatment facilities to comply with US, Japan, South Korea, and Australian quarantine mandates.

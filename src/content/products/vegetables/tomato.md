@@ -20,9 +20,9 @@ packaging: "6kg / 10kg export corrugated cartons with foam layer separators"
 moq: "1 x 40ft Reefer Container (18 - 20 MT)"
 featured: false
 seo:
-  title: "Fresh Indian Tomatoes Exporter | Plum & Round Export Tomatoes"
+  title: "Fresh Indian Tomatoes Exporter | Plum & Round Export"
   description: "B2B supply of fresh Indian tomatoes. Exported in temperature-controlled reefers at optimal harvest maturity for Middle East and Asian markets."
 ---
 
-### Packhouse Inspection
+## Packhouse Inspection
 Automated roller washing, sanitizing water rinse, gentle air-drying, and electronic weight-grading before boxing.

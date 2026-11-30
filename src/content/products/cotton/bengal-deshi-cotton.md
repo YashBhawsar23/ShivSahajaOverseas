@@ -7,7 +7,7 @@ description: "Bengal Deshi Cotton is renowned worldwide for its distinctive high
 image: "/images/products/bengal-deshi-cotton.webp"
 gallery:
   - "/images/products/bengal-deshi-cotton.webp"
-  - "https://images.unsplash.com/photo-1529087795572-98e214aeeb79?auto=format&fit=crop&w=1000&q=80"
+  - "/images/products/shankar-6-indian-cotton.webp"
 hsCode: "5201.00.15"
 tradeType: "export"
 origin: "India (Rajasthan / Punjab / Haryana Belts)"
@@ -26,10 +26,10 @@ seo:
   description: "Source high-micronaire Bengal Deshi cotton directly from India with Shivsahaja Overseas. Premium coarse cotton bales for surgical and industrial use."
 ---
 
-### Commodity Overview
+## Commodity Overview
 Bengal Deshi Cotton represents a historic Indian fiber heritage, recognized for its rough handle, low lint neps, and exceptional absorbency when processed. 
 
-### Processing & Packing
+## Processing & Packing
 - Fully ginned using modern saw-gins and roller-gins.
 - Stringently screened for foreign matter and polypropylene contamination.
 - Standardized bale wrapping with rust-proof steel strapping.

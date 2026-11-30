@@ -7,6 +7,7 @@ interface Props {
   image?: string;
   canonicalURL?: URL | string;
   type?: 'website' | 'article' | 'product';
+  noindex?: boolean;
 }
 
 const siteTitleDefault = 'Shivsahaja Overseas | Global Trade & Commodity Exports';
@@ -16,9 +17,10 @@ const siteUrl = SITE_CONFIG.siteUrl;
 const {
   title,
   description = siteDescriptionDefault,
-  image = '/images/og-banner.png',
+  image = '/images/og-banner.jpg',
   canonicalURL = Astro.url.href,
   type = 'website',
+  noindex = false,
 } = Astro.props;
 
 const brandSuffix = ' | Shivsahaja Overseas';
@@ -40,14 +42,13 @@ const resolvedImage = image.startsWith('http') ? image : `${siteUrl}${image}`;
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <meta name="generator" content={Astro.generator} />
 
-<!-- Canonical URL -->
+<!-- Canonical URL & Indexing Directives -->
 <link rel="canonical" href={resolvedCanonical} />
+{noindex && <meta name="robots" content="noindex, nofollow" />}
 
 <!-- Primary Meta Tags -->
 <title>{pageTitle}</title>
-<meta name="title" content={pageTitle} />
 <meta name="description" content={description} />
-<meta name="keywords" content="Shivsahaja Overseas, Indian agricultural exports, cotton export India, spices exporter, grain supplier, Indian pulses, APEDA certified exporter, B2B agro trade" />
 <meta name="author" content="Shivsahaja Overseas" />
 <meta name="theme-color" content="#102C50" />
 
@@ -66,14 +67,3 @@ const resolvedImage = image.startsWith('http') ? image : `${siteUrl}${image}`;
 <meta property="twitter:title" content={pageTitle} />
 <meta property="twitter:description" content={description} />
 <meta property="twitter:image" content={resolvedImage} />
-
-<!-- Preconnect for Remote Image CDN & Fonts -->
-<link rel="preconnect" href="https://images.unsplash.com" />
-<link rel="dns-prefetch" href="https://images.unsplash.com" />
-<!-- Google Fonts Preconnect for Premium Corporate Typography -->
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link
-  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
-  rel="stylesheet"
-/>

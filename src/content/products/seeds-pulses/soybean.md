@@ -25,5 +25,5 @@ seo:
   description: "Exporting 100% non-GMO Indian yellow soybeans. High protein and oil content for soy food manufacturing, oil crushing, and commercial animal feed."
 ---
 
-### 100% Non-GMO Certified
+## 100% Non-GMO Certified
 Tested via certified independent laboratories (SGS / Intertek) with Non-GMO PCR test reports provided with each ocean shipment.

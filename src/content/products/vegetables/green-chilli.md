@@ -21,8 +21,8 @@ moq: "Air Freight: 1,000 kg / Ocean Reefer: 1 x 40ft Container"
 featured: false
 seo:
   title: "Fresh Indian Green Chilli Exporter | G4 Hot Chilli Wholesale"
-  description: "Exporting fresh green chillies (G4 and Bullet) from India. Pre-cooled, sorted for uniform length, shipped via air and sea reefers."
+  description: "Exporting fresh G4 and Bullet green chillies from India. Pre-cooled, hand-graded for length, and dispatched in vented cartons via air and sea reefers."
 ---
 
-### Cold Chain Protocol
+## Cold Chain Protocol
 Maintained under uninterrupted post-harvest cold chain (+7°C) to prevent ethylene accumulation, dehydration, and yellowing.

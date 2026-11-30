@@ -4,9 +4,9 @@ slug: "noor-jahan-mango"
 category: "fruits"
 shortDescription: "Rare, legendary giant heritage mango variety weighing up to 2-3 kg per fruit, sourced exclusively from MP."
 description: "The Noor Jahan Mango is a rare, aristocratic heritage mango variety with historical Afghan lineage, cultivated in the Alirajpur district of Madhya Pradesh. Renowned for its enormous size (individual mangoes weighing between 1.5 kg to 3.5 kg) and delicate floral aroma, it is an exclusive luxury seasonal commodity available upon advance pre-order."
-image: "https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=1000&q=80"
+image: "/images/products/noor-jahan-mango.webp"
 gallery:
-  - "https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=1000&q=80"
+  - "/images/products/noor-jahan-mango.webp"
 hsCode: "0804.50.20"
 tradeType: "export"
 origin: "India (Katthiwada, Alirajpur, Madhya Pradesh)"
@@ -21,8 +21,8 @@ moq: "Pre-order reservation (Air freight parcels)"
 featured: false
 seo:
   title: "Rare Noor Jahan Mango Exporter | Giant Indian Heritage Mango"
-  description: "Exclusive seasonal export of rare Indian Noor Jahan giant mangoes. Sourced from Alirajpur heritage groves for specialty connoisseurs."
+  description: "Exclusive seasonal export of rare Indian Noor Jahan giant mangoes. Sourced from Alirajpur heritage orchards with air cargo cold-chain logistics."
 ---
 
-### Rare Heritage Collection
+## Rare Heritage Collection
 Available strictly through pre-season procurement reservations due to the limited number of registered heritage trees in Central India.

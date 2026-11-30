@@ -60,22 +60,34 @@ const aboutPageSchema = {
 
 const organizationSchema = {
   '@context': 'https://schema.org',
-  '@type': 'Corporation',
+  '@type': ['Corporation', 'WholesaleStore'],
   name: SITE_CONFIG.legalName,
   url: SITE_CONFIG.siteUrl,
-  logo: `${SITE_CONFIG.siteUrl}/images/og-banner.png`,
+  logo: `${SITE_CONFIG.siteUrl}/images/og-banner.jpg`,
+  image: `${SITE_CONFIG.siteUrl}/images/og-banner.jpg`,
   description: 'Premier Indian agricultural export enterprise supplying verified fresh fruits, vegetables, spices, grains, pulses, and cotton worldwide.',
   email: SITE_CONFIG.contact.email,
+  telephone: SITE_CONFIG.contact.phone,
   address: getPostalAddressSchema(),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_CONFIG.siteUrl}/` },
+    { '@type': 'ListItem', position: 2, name: 'About Us', item: `${SITE_CONFIG.siteUrl}/about/` },
+  ],
 };
 ---
 
 <BaseLayout
-  title="About Us | Corporate Profile & Heritage"
-  description="Discover Shivsahaja Overseas: a premier Indian agricultural trading house bridging prime farming clusters with international commodity markets."
+  title="About Shivsahaja Overseas | Indian Agro Export House"
+  description="Learn about Shivsahaja Overseas, an India-based agro exporter bridging Maharashtra, MP, and Gujarat farm clusters with global buyers via JNPT and Mundra."
 >
   <JsonLd slot="head" schema={organizationSchema} />
   <JsonLd slot="head" schema={aboutPageSchema} />
+  <JsonLd slot="head" schema={breadcrumbSchema} />
   <!-- Hero Banner -->
   <section class="py-20 bg-gradient-to-b from-[#102C50] to-[#183B63] text-white relative">
     <Container>
@@ -83,7 +95,7 @@ const organizationSchema = {
         <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#B69A63]/20 border border-[#B69A63]/40 text-[#CBB482] text-xs font-bold uppercase tracking-wider mb-4">
           Corporate Identity &bull; Trusted Partner
         </span>
-        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
           Pioneering Trust in International <span class="text-[#B69A63]">Agro Trade</span>
         </h1>
         <p class="mt-5 text-base sm:text-lg text-slate-200 leading-relaxed font-light">
@@ -124,18 +136,20 @@ const organizationSchema = {
           <div class="grid grid-cols-2 gap-4">
             <div class="rounded-2xl overflow-hidden shadow-lg border border-[#E8E5DC] aspect-4/5">
               <img
-                src="/images/about-produce.webp" width="600" height="750"
+                src="/images/about-produce.webp" width="853" height="1024"
                 alt="Fresh Indian fruits and vegetables including mangoes, bananas, pomegranate, sapota, onions, tomatoes, ginger, garlic, and green chillies"
                 class="w-full h-full object-cover"
                 loading="lazy"
+                decoding="async"
               />
             </div>
             <div class="rounded-2xl overflow-hidden shadow-lg border border-[#E8E5DC] aspect-4/5 mt-8">
               <img
-                src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=600&q=80" width="600" height="750" width="600" height="750"
-                alt="Pure Indian spices and turmeric harvest"
+                src="/images/about/indian-spices-harvest.webp" width="800" height="1000"
+                alt="Pure Indian spices and turmeric harvest prepared for export grading"
                 class="w-full h-full object-cover"
                 loading="lazy"
+                decoding="async"
               />
             </div>
           </div>

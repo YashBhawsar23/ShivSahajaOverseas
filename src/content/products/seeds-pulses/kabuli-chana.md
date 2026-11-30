@@ -22,8 +22,8 @@ moq: "1 x 20ft FCL Container (24 MT)"
 featured: true
 seo:
   title: "Kabuli Chana Chickpeas Exporter India | Jumbo Garbanzo Beans"
-  description: "Exporting machine-cleaned and Sortex-graded Indian Kabuli Chana (chickpeas) in 42/44, 44/46, and 58/60 counts to global markets."
+  description: "Exporting machine-cleaned and Sortex-graded Indian Kabuli Chana chickpeas in 42/44, 44/46, and 58/60 bold counts to international food buyers."
 ---
 
-### Grading & Size Consistency
+## Grading & Size Consistency
 Every consignment passes through optical color sorting cameras to eliminate stained, green, or insect-damaged seeds.

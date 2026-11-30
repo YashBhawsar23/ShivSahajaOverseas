@@ -2,6 +2,7 @@
 import type { ProductEntry } from '../../utils/products';
 import { getCategoryDetails } from '../../utils/products';
 import { SITE_CONFIG } from '../../config/site';
+import { getImageDimensions } from '../../utils/imageDimensions';
 
 interface Props {
   product: ProductEntry;
@@ -13,6 +14,8 @@ interface Props {
 const { product, class: className = '', variant = 'full', eager = false } = Astro.props;
 const { data } = product;
 const categoryInfo = getCategoryDetails(data.category);
+const imgDims = getImageDimensions(data.image);
+const altText = `${data.name} - Export quality Indian ${categoryInfo?.name || data.category}`;
 const isMinimal = variant === 'minimal';
 const { enableImport } = SITE_CONFIG.features;
 
@@ -43,7 +46,7 @@ const tradeTypeBadgeClass = tradeTypeBadgeClasses[data.tradeType] || 'bg-emerald
       <div class="relative aspect-4/3 w-full bg-slate-100 overflow-hidden">
         <img
           src={data.image}
-          alt={data.name} width="400" height="300"
+          alt={altText} width={imgDims.width} height={imgDims.height}
           loading={eager ? 'eager' : 'lazy'}
           decoding="async"
           class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"
@@ -75,7 +78,7 @@ const tradeTypeBadgeClass = tradeTypeBadgeClasses[data.tradeType] || 'bg-emerald
   <div class="relative aspect-4/3 w-full bg-slate-100 overflow-hidden">
     <img
       src={data.image}
-      alt={data.name} width="400" height="300"
+      alt={altText} width={imgDims.width} height={imgDims.height}
       loading="lazy"
       decoding="async"
       class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"

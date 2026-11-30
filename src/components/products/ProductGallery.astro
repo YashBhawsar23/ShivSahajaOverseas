@@ -1,13 +1,17 @@
 ---
+import { getImageDimensions } from '../../utils/imageDimensions';
+
 interface Props {
   mainImage: string;
   gallery?: string[];
   productName: string;
+  categoryName?: string;
   class?: string;
 }
 
-const { mainImage, gallery = [], productName, class: className = '' } = Astro.props;
+const { mainImage, gallery = [], productName, categoryName = 'Agricultural Commodity', class: className = '' } = Astro.props;
 const allImages = [mainImage, ...gallery.filter((img) => img !== mainImage)];
+const mainDims = getImageDimensions(allImages[0]);
 ---
 
 <div class:list={['space-y-4', className]} id="product-gallery">
@@ -16,9 +20,9 @@ const allImages = [mainImage, ...gallery.filter((img) => img !== mainImage)];
     <img
       id="gallery-main-image"
       src={allImages[0]}
-      alt={`${productName} primary display`}
-      width="800"
-      height="600"
+      alt={`${productName} - ${categoryName} bulk export grade commodity from India`}
+      width={mainDims.width}
+      height={mainDims.height}
       fetchpriority="high"
       class="w-full h-full object-cover object-center transition-all duration-300"
       loading="eager"
@@ -47,11 +51,12 @@ const allImages = [mainImage, ...gallery.filter((img) => img !== mainImage)];
         >
           <img
             src={img}
-            alt={`${productName} thumbnail ${idx + 1}`}
-            width="80"
-            height="80"
+            alt={`${productName} export lot view ${idx + 1}`}
+            width={getImageDimensions(img).width}
+            height={getImageDimensions(img).height}
             class="w-full h-full object-cover"
             loading="lazy"
+            decoding="async"
           />
         </button>
       ))}

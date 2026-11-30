@@ -4,9 +4,9 @@ slug: "carded-and-combed-cotton"
 category: "cotton"
 shortDescription: "Refined sliver and combed cotton fiber cleared of short fibers and impurities for luxury knitting and weaving."
 description: "Carded and Combed Cotton sliver is processed through multi-stage carding and precision combing engines to remove short fibers, neps, and seed fragments. The resulting parallelized fibers provide superior softness, uniform yarn count, and unmatched yarn tensile strength for premium knitwear and luxury shirting."
-image: "https://images.unsplash.com/photo-1703495330144-0ab603d059ef?auto=format&fit=crop&w=1000&q=80"
+image: "/images/products/carded-combed-cotton.webp"
 gallery:
-  - "https://images.unsplash.com/photo-1703495330144-0ab603d059ef?auto=format&fit=crop&w=1000&q=80"
+  - "/images/products/carded-combed-cotton.webp"
 hsCode: "5203.00.00"
 tradeType: "both"
 origin: "India"
@@ -24,5 +24,5 @@ seo:
   description: "Export supply of premium combed and carded cotton slivers from India for high-end spinning mills and luxury textile manufacturing under CIF/FOB terms."
 ---
 
-### High Purity Fiber Processing
+## High Purity Fiber Processing
 Designed for automated spinning mills demanding consistent high speed without end-breakages.

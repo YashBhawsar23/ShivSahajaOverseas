@@ -3,20 +3,21 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Container from '../components/common/Container.astro';
 import JsonLd from '../components/seo/JsonLd.astro';
 import { SITE_CONFIG } from '../config/site';
+import { getImageDimensions } from '../utils/imageDimensions';
 
 const galleryItems = [
   {
     title: 'Bhagwa Pomegranate Orchard Packhouse',
     category: 'perishables',
     categoryName: 'Fresh Fruits',
-    image: 'https://images.unsplash.com/photo-1541344999736-83eca272f6fc?auto=format&fit=crop&w=1000&h=750&q=80',
+    image: '/images/products/bhagwa-pomegranate.webp',
     caption: 'Individual sorting and foam cushioning of fresh Bhagwa pomegranates under APEDA HortiNet export protocol.',
   },
   {
     title: 'Grand Nain Cavendish Banana Reefer Stuffing',
     category: 'perishables',
     categoryName: 'Fresh Fruits',
-    image: 'https://images.unsplash.com/photo-1709689152017-72866aa61d7f?auto=format&fit=crop&w=1000&h=750&q=80',
+    image: '/images/gallery/cavendish-banana-reefer-loading.webp',
     caption: 'Vacuum-sealed cartons of G9 Cavendish bananas loaded into 40ft Controlled Atmosphere (CA) reefer containers at +13.5°C.',
   },
   {
@@ -30,7 +31,7 @@ const galleryItems = [
     title: 'Sortex Cleaning & Purity Grader',
     category: 'processing',
     categoryName: 'Spices & Processing',
-    image: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1000&q=80',
+    image: '/images/gallery/sortex-spices-processing.webp',
     caption: 'High-speed optical color sorters separating discolored pods and seeds from premium Guntur red chilli and turmeric batches.',
   },
   {
@@ -44,14 +45,14 @@ const galleryItems = [
     title: 'Kabuli Chana Color Sorting & Bagging',
     category: 'grains',
     categoryName: 'Seeds & Pulses',
-    image: 'https://images.unsplash.com/photo-1788629071741-b69c10388162?auto=format&fit=crop&w=1000&h=750&q=80',
+    image: '/images/gallery/kabuli-chana-sorting-bagging.webp',
     caption: 'Export bagging of jumbo count Kabuli Chana into 25kg PP bags with custom buyer markings.',
   },
   {
     title: 'Milling Wheat & Grain Warehousing',
     category: 'grains',
     categoryName: 'Grains & Pulses',
-    image: 'https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=1000&q=80',
+    image: '/images/products/indian-milling-wheat.webp',
     caption: 'Moisture-controlled grain silo storage and aspirator pre-cleaning for hard amber milling wheat.',
   },
   {
@@ -65,10 +66,10 @@ const galleryItems = [
     title: 'Deepwater Container Terminal Drayage',
     category: 'logistics',
     categoryName: 'Port Logistics',
-    image: 'https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1000&q=80',
+    image: '/images/gallery/jnpt-container-terminal-drayage.webp',
     caption: 'Containerized vessel loading operations at JNPT (Nhava Sheva Port), executing weekly scheduled departures to the Middle East and Europe.',
   },
-];
+].map((item) => ({ ...item, dims: getImageDimensions(item.image) }));
 
 const galleryPageSchema = {
   '@context': 'https://schema.org',
@@ -89,8 +90,8 @@ const breadcrumbSchema = {
 ---
 
 <BaseLayout
-  title="Infrastructure & Commodity Gallery"
-  description="Explore the operational facilities, commodity inspections, port logistics, and processing technology behind Shivsahaja Overseas trade operations."
+  title="Export Facilities & Port Gallery"
+  description="View packhouse grading, Sortex spice processing, cotton baling, and JNPT container loading operations by Indian agro exporter Shivsahaja Overseas."
 >
   <JsonLd slot="head" schema={galleryPageSchema} />
   <JsonLd slot="head" schema={breadcrumbSchema} />
@@ -101,7 +102,7 @@ const breadcrumbSchema = {
         <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#B69A63]/20 border border-[#B69A63]/40 text-[#CBB482] text-xs font-bold uppercase tracking-wider mb-4">
           Field &amp; Port Operations
         </span>
-        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
           Operational Facilities &amp; <span class="text-[#B69A63]">Trade Gallery</span>
         </h1>
         <p class="mt-5 text-base sm:text-lg text-slate-200 leading-relaxed font-light">
@@ -173,8 +174,8 @@ const breadcrumbSchema = {
             <div class="relative aspect-4/3 overflow-hidden bg-slate-100">
               <img
                 src={item.image}
-                alt={item.title}
-                loading="lazy" width="800" height="600"
+                alt={`${item.title} — ${item.categoryName} export facility`}
+                loading="lazy" decoding="async" width={item.dims.width} height={item.dims.height}
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
               />
               <div class="absolute top-3 left-3">

@@ -21,8 +21,8 @@ moq: "1 x 40ft Reefer Container (26 - 28 MT)"
 featured: false
 seo:
   title: "Fresh Indian Garlic Exporter | High Allicin Garlic Bulbs"
-  description: "B2B exporter of fresh Indian garlic. Machine cleaned, sorted, and packed for international retail and food processing buyers."
+  description: "B2B exporter of fresh high-allicin Indian garlic bulbs. Machine cleaned, cured, and packed in mesh bags for international retail and food processing."
 ---
 
-### Natural Curing & Packing
+## Natural Curing & Packing
 Roots shaved flush, stalks trimmed to under 1 cm, and skins air-brushed to remove soil particles before packing into cartons or breathable bags.

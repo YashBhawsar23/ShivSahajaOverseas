@@ -2,6 +2,7 @@
 import Container from '../common/Container.astro';
 import SectionHeader from '../common/SectionHeader.astro';
 import { CERTIFICATE_SLOTS, type CertificateItem } from '../../config/site';
+import { getImageDimensions } from '../../utils/imageDimensions';
 
 interface Props {
   certificates?: CertificateItem[];
@@ -40,8 +41,8 @@ const visibleCertificates = certificates.filter((cert) => Boolean(cert.image && 
                 <img
                   src={cert.image}
                   alt={cert.alt || cert.title}
-                  width="1785"
-                  height="2526"
+                  width={getImageDimensions(cert.image, { width: 1785, height: 2526 }).width}
+                  height={getImageDimensions(cert.image, { width: 1785, height: 2526 }).height}
                   loading="lazy"
                   decoding="async"
                   class="w-full h-full object-contain bg-white p-1 transition-transform duration-300 group-hover:scale-[1.015]"

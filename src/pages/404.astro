@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Container from '../components/common/Container.astro';
+import Button from '../components/common/Button.astro';
+---
+
+<BaseLayout
+  title="Page Not Found | Shivsahaja Overseas"
+  description="The requested page or commodity URL could not be found on Shivsahaja Overseas. Explore our verified export catalogue or contact our trade desk."
+  noindex={true}
+>
+  <section class="py-24 sm:py-32 bg-[#F8F7F3] border-b border-[#E8E5DC]">
+    <Container>
+      <div class="max-w-2xl mx-auto text-center space-y-6 bg-white p-8 sm:p-12 rounded-3xl border border-[#E8E5DC] shadow-sm">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#102C50]/10 text-[#102C50] text-xs font-bold uppercase tracking-wider font-mono">
+          Error 404 &bull; Route Not Found
+        </span>
+
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-[#102C50] tracking-tight leading-tight">
+          Requested Page Could Not Be Located
+        </h1>
+
+        <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+          The page or commodity listing you are looking for may have moved or been updated. Explore our active export catalogue or reach out to our trade desk directly.
+        </p>
+
+        <div class="pt-4 flex flex-wrap items-center justify-center gap-4">
+          <Button href="/" variant="primary" size="md">
+            Return to Homepage
+          </Button>
+          <Button href="/products/" variant="gold" size="md">
+            Browse Product Catalogue
+          </Button>
+          <Button href="/contact/" variant="outline" size="md">
+            Contact Trade Desk
+          </Button>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

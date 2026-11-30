@@ -16,6 +16,9 @@ export const SITE_CONFIG = {
    */
   contact: {
     email: 'enquiry@shivsahajaoverseas.com',
+    phone: '+91-99770-28934',
+    phoneDisplay: '+91 99770 28934',
+    phoneHref: 'tel:+919977028934',
     address: {
       building: 'Maa Bhagwati Kripa Building',
       street: 'Mandir Chowk, Bistan',

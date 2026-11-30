@@ -3,6 +3,15 @@ import BaseHead from '../components/seo/BaseHead.astro';
 import Header from '../components/common/Header.astro';
 import Footer from '../components/common/Footer.astro';
 import WhatsAppButton from '../components/common/WhatsAppButton.astro';
+import '@fontsource/inter/300.css';
+import '@fontsource/inter/400.css';
+import '@fontsource/inter/500.css';
+import '@fontsource/inter/600.css';
+import '@fontsource/inter/700.css';
+import '@fontsource/manrope/500.css';
+import '@fontsource/manrope/600.css';
+import '@fontsource/manrope/700.css';
+import '@fontsource/manrope/800.css';
 import '../styles/global.css';
 
 interface Props {
@@ -12,15 +21,24 @@ interface Props {
   type?: 'website' | 'article' | 'product';
   hasBottomBar?: boolean;
   hideFloatingWhatsApp?: boolean;
+  noindex?: boolean;
 }
 
-const { title, description, image, type = 'website', hasBottomBar = false, hideFloatingWhatsApp = false } = Astro.props;
+const {
+  title,
+  description,
+  image,
+  type = 'website',
+  hasBottomBar = false,
+  hideFloatingWhatsApp = false,
+  noindex = false,
+} = Astro.props;
 ---
 
 <!doctype html>
 <html lang="en" class="h-full scroll-smooth">
   <head>
-    <BaseHead title={title} description={description} image={image} type={type} />
+    <BaseHead title={title} description={description} image={image} type={type} noindex={noindex} />
     <slot name="head" />
   </head>
   <body class:list={[
@@ -52,7 +70,7 @@ const { title, description, image, type = 'website', hasBottomBar = false, hideF
     <!-- Universal Sticky WhatsApp Inquiry Widget -->
     {!hideFloatingWhatsApp && <WhatsAppButton />}
 
-    <!-- Google Translate Script Initialization -->
+    <!-- Lazy-Loaded Google Translate Script (loaded on cookie or user interaction) -->
     <script is:inline>
       window.googleTranslateElementInit = function() {
         if (window.google && window.google.translate) {
@@ -62,8 +80,25 @@ const { title, description, image, type = 'website', hasBottomBar = false, hideF
           }, 'google_translate_element');
         }
       };
+
+      window.loadGoogleTranslate = function() {
+        if (window.__googleTranslateLoaded || document.getElementById('gt-script-loader')) return;
+        window.__googleTranslateLoaded = true;
+        var s = document.createElement('script');
+        s.id = 'gt-script-loader';
+        s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+        s.async = true;
+        document.body.appendChild(s);
+      };
+
+      if (document.cookie.indexOf('googtrans=') !== -1) {
+        if (document.readyState === 'complete') {
+          window.loadGoogleTranslate();
+        } else {
+          window.addEventListener('load', window.loadGoogleTranslate, { once: true });
+        }
+      }
     </script>
-    <script is:inline defer src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
     <!-- Lenis Smooth Momentum Scrolling -->
     <script>

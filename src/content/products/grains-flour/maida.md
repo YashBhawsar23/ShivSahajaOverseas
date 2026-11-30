@@ -4,9 +4,9 @@ slug: "maida"
 category: "grains-flour"
 shortDescription: "Ultra-fine, silky refined wheat flour milled from cleaned endosperm, delivering superior stretch and baking rise."
 description: "Shivsahaja Overseas Maida is finely roller-milled from the starchy endosperm of selected Indian hard wheat grains. Free from chemical bleaches, our all-purpose flour offers exceptional dough elasticity, ideal water absorption, and velvety texture for bakeries, pastry kitchens, biscuits, and traditional Asian flatbreads."
-image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=80"
+image: "/images/products/refined-maida-flour.webp"
 gallery:
-  - "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=80"
+  - "/images/products/refined-maida-flour.webp"
 hsCode: "1101.00.00"
 tradeType: "export"
 origin: "India"
@@ -25,5 +25,5 @@ seo:
   description: "Exporting premium refined wheat flour (Maida) from certified Indian roller flour mills. High gluten and uniform granularity for commercial bakeries."
 ---
 
-### Baking Performance
+## Baking Performance
 Guaranteed dough stability and elongation parameters verified on alveograph tests.

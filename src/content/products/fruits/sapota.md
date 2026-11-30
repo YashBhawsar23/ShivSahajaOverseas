@@ -4,9 +4,9 @@ slug: "sapota-chikoo"
 category: "fruits"
 shortDescription: "Sweet, caramel-honey flavored Kalipatti and Cricket Ball chikoos with smooth brown skin and soft malty flesh."
 description: "Directly harvested from the coastal GI-tagged horticultural zones of Dahanu-Gholvad (Maharashtra) and Valsad (Gujarat). Kalipatti Sapota is celebrated for its high natural sweetness (up to 22° Brix), round-to-oval shape, rich calcium content, and luscious brown pulp reminiscent of brown sugar and malt."
-image: "https://images.unsplash.com/photo-1563147592-6767f86ba8da?auto=format&fit=crop&w=1000&q=80"
+image: "/images/products/kalipatti-sapota.webp"
 gallery:
-  - "https://images.unsplash.com/photo-1563147592-6767f86ba8da?auto=format&fit=crop&w=1000&q=80"
+  - "/images/products/kalipatti-sapota.webp"
 hsCode: "0810.90.30"
 tradeType: "export"
 origin: "India (Dahanu, Maharashtra / Valsad, Gujarat)"
@@ -24,5 +24,5 @@ seo:
   description: "Exporting high brix Indian Sapota (Chikoo) from GI coastal zones. Sweet, caramel flavored fruit packed for international air and sea logistics."
 ---
 
-### Natural Post-Harvest Care
+## Natural Post-Harvest Care
 Harvested at physiological maturity, de-latexed, gently brushed, and stored at +12°C to ensure an even ripening curve upon delivery.

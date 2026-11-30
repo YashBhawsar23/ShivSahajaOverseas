@@ -56,8 +56,8 @@ const breadcrumbSchema = {
 ---
 
 <BaseLayout
-  title={`${category.name} Exporter & Supplier India`}
-  description={`Export-grade Indian ${category.name.toLowerCase()} sourced from prime agricultural belts. Verified specifications, sortex cleaned, and FOB/CIF shipping.`}
+  title={category.seoTitle}
+  description={category.seoDescription}
 >
   <JsonLd slot="head" schema={breadcrumbSchema} />
   <JsonLd slot="head" schema={itemListSchema} />
@@ -79,7 +79,7 @@ const breadcrumbSchema = {
           Commodity Category Showcase
         </span>
 
-        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
           Indian <span class="text-[#B69A63]">{category.name}</span> Export
         </h1>
 
@@ -99,14 +99,15 @@ const breadcrumbSchema = {
       </div>
 
       <!-- Category Products Grid -->
+      <h2 class="sr-only">{category.name} Varieties Available for Export</h2>
       <ProductGrid products={products} />
 
       <!-- Category Quick Contact Banner -->
       <div class="mt-16 p-8 rounded-2xl bg-white border border-[#E8E5DC] shadow-sm max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">
         <div>
-          <h3 class="text-xl font-bold text-[#102C50]">
+          <h2 class="text-xl font-bold text-[#102C50]">
             Inquire About Bulk {category.name} Shipments
-          </h3>
+          </h2>
           <p class="text-xs sm:text-sm text-slate-600 mt-1">
             Request our latest seasonal market report, laboratory specifications, and FOB/CIF price quotation.
           </p>

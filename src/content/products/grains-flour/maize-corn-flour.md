@@ -22,8 +22,8 @@ moq: "1 x 20ft FCL Container (20 MT)"
 featured: false
 seo:
   title: "Non-GMO Indian Corn Flour Exporter | Milled Maize Flour"
-  description: "B2B export supply of premium non-GMO Indian corn flour. Uniform particle granulation and certified food-grade purity for industrial bakeries and food processors."
+  description: "B2B export supply of premium non-GMO Indian corn flour. Uniform particle granulation and food-grade FSSAI purity for global bakeries and mills."
 ---
 
-### Natural Milling Precision
+## Natural Milling Precision
 Stone-ground or roller-milled with de-germination technology to ensure longer shelf stability without rancidity.

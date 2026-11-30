@@ -59,13 +59,23 @@ const certificationsSchema = {
   url: `${SITE_CONFIG.siteUrl}/certifications/`,
   description: 'Quality compliance and statutory export standards governing Shivsahaja Overseas including APEDA, FSSAI, Spices Board, DGFT, and NPPO.',
 };
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_CONFIG.siteUrl}/` },
+    { '@type': 'ListItem', position: 2, name: 'Certifications', item: `${SITE_CONFIG.siteUrl}/certifications/` },
+  ],
+};
 ---
 
 <BaseLayout
-  title="Certifications & Quality Compliance Framework"
-  description="Review the regulatory credentials, food safety frameworks, and inspection protocols governing Shivsahaja Overseas international export shipments."
+  title="Export Certifications (DGFT, FSSAI, APEDA) | Shivsahaja"
+  description="Verify Shivsahaja Overseas export registrations: DGFT IEC, FSSAI Central License, GST, and APEDA, Spices Board, and SGS quality standards."
 >
   <JsonLd slot="head" schema={certificationsSchema} />
+  <JsonLd slot="head" schema={breadcrumbSchema} />
   <!-- Hero Section -->
   <section class="py-20 bg-gradient-to-b from-[#102C50] to-[#183B63] text-white relative">
     <Container>
@@ -73,7 +83,7 @@ const certificationsSchema = {
         <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#B69A63]/20 border border-[#B69A63]/40 text-[#CBB482] text-xs font-bold uppercase tracking-wider mb-4">
           Statutory Standards &bull; Zero Compromise
         </span>
-        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
           Quality Certifications &amp; <span class="text-[#B69A63]">Regulatory Adherence</span>
         </h1>
         <p class="mt-5 text-base sm:text-lg text-slate-200 leading-relaxed font-light">

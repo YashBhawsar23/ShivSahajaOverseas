@@ -24,5 +24,5 @@ seo:
   description: "Authentic Indian Garam Masala export blend formulated with freshly roasted whole spices. Laboratory certified purity with custom bulk food service packaging."
 ---
 
-### Master Blend Formula
+## Master Blend Formula
 Custom aromatic profiles tailored for institutional food service, restaurants, and retail supermarket repackers.

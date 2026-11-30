@@ -20,9 +20,9 @@ packaging: "50kg HDPE bags or 1-ton jumbo bulk tote bags"
 moq: "1 x 20ft FCL Container (20 MT)"
 featured: false
 seo:
-  title: "Indian Guar Seeds Exporter | Raw Cyamopsis Tetragonoloba Supply"
-  description: "Direct exporter of high-viscosity Indian guar seeds. Premium origin from Rajasthan for guar gum processors and animal nutrition."
+  title: "Indian Guar Seeds Exporter | Cyamopsis Tetragonoloba"
+  description: "Direct exporter of high-viscosity Indian guar seeds. Machine-cleaned Rajasthan origin supplied in 25kg/50kg bags for gum and industrial processors."
 ---
 
-### Natural Thickening Precursor
+## Natural Thickening Precursor
 Cleaned with pneumatic gravity separators to ensure seed integrity and maximum gum recovery yield.

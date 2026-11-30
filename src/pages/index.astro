@@ -14,17 +14,28 @@ import { SITE_CONFIG, getPostalAddressSchema } from '../config/site';
 
 const organizationSchema = {
   '@context': 'https://schema.org',
-  '@type': 'Corporation',
+  '@type': ['Corporation', 'WholesaleStore'],
   name: SITE_CONFIG.legalName,
   legalName: SITE_CONFIG.legalName,
   url: SITE_CONFIG.siteUrl,
-  logo: `${SITE_CONFIG.siteUrl}/images/og-banner.png`,
+  logo: `${SITE_CONFIG.siteUrl}/images/og-banner.jpg`,
+  image: `${SITE_CONFIG.siteUrl}/images/og-banner.jpg`,
   description: 'Premier Indian agricultural export enterprise supplying verified fresh fruits, vegetables, spices, grains, pulses, and cotton.',
   email: SITE_CONFIG.contact.email,
+  telephone: SITE_CONFIG.contact.phone,
+  areaServed: 'Worldwide',
+  knowsAbout: [
+    'Indian Agricultural Exports',
+    'Fresh Fruits and Vegetables Export',
+    'Spices Board Certified Indian Spices',
+    'Non-GMO Indian Pulses and Food Grains',
+    'Raw Shankar-6 and Bengal Deshi Cotton Bales',
+  ],
   address: getPostalAddressSchema(),
   contactPoint: {
     '@type': 'ContactPoint',
-    telephone: '+91-99770-28934',
+    telephone: SITE_CONFIG.contact.phone,
+    email: SITE_CONFIG.contact.email,
     contactType: 'sales',
     availableLanguage: ['English', 'Hindi'],
   },
@@ -39,8 +50,8 @@ const webSiteSchema = {
 ---
 
 <BaseLayout
-  title="Shivsahaja Overseas | Indian Agricultural Exports"
-  description="Shivsahaja Overseas is a premier Indian export and trading house supplying verified fresh fruits and vegetables, spices, pulses, grains, and raw cotton worldwide."
+  title="Shivsahaja Overseas | Indian Agricultural & Cotton Exporter"
+  description="Shivsahaja Overseas exports APEDA and FSSAI certified Indian fruits, vegetables, spices, pulses, grains, and raw cotton worldwide under FOB and CIF."
 >
   <JsonLd slot="head" schema={organizationSchema} />
   <JsonLd slot="head" schema={webSiteSchema} />

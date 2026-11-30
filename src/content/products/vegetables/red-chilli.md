@@ -21,9 +21,9 @@ packaging: "5kg, 10kg, 25kg, 50kg jute bags or compressed carton bales"
 moq: "1 x 40ft HC Container (14 MT loose / 18 MT pressed)"
 featured: true
 seo:
-  title: "Guntur Dry Red Chilli Exporter India | Teja & Sannam Chillies"
-  description: "Exporting premium whole dry red chillies from Guntur. Stemless Teja S17 and Byadgi chillies with guaranteed heat and color retention."
+  title: "Guntur Dry Red Chilli Exporter | Teja S17 & Sannam"
+  description: "Exporting whole dry red chillies from Guntur, India. Stemless Teja S17, Sannam S4, and Byadgi varieties laboratory tested for aflatoxins and ASTA."
 ---
 
-### Standardized Grading
+## Standardized Grading
 Available in both whole pod form and compressed hydraulic bales for volume-efficient ocean shipping.
