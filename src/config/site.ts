@@ -9,7 +9,7 @@ export const SITE_CONFIG = {
   name: 'Shivsahaja Overseas',
   legalName: 'Shivsahaja Overseas',
   tagline: 'Global Trade | Trusted Partner | Borderless Growth',
-  siteUrl: 'https://shivsahajaoverseas.com',
+  siteUrl: 'https://www.shivsahajaoverseas.com',
 
   /**
    * Verified Corporate Contact & Registered Office Address

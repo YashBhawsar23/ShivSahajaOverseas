@@ -21,27 +21,31 @@ interface NavItem {
 
 const allNavItems: NavItem[] = [
   { label: 'Home', href: '/' },
-  { label: 'About Us', href: '/about' },
+  { label: 'About Us', href: '/about/' },
   {
     label: 'Products',
-    href: '/products',
+    href: '/products/',
     children: categories.map((c) => ({
       label: c.name,
-      href: `/products/category/${c.id}`,
+      href: `/products/category/${c.id}/`,
     })),
   },
-  { label: 'Global Trade', href: '/trade', hidden: !SITE_CONFIG.features.enableGlobalTrade },
-  { label: 'Import', href: '/import', hidden: !SITE_CONFIG.features.enableImport },
-  { label: 'Certifications', href: '/certifications' },
-  { label: 'Gallery', href: '/gallery' },
-  { label: 'Contact', href: '/contact' },
+  { label: 'Global Trade', href: '/trade/', hidden: !SITE_CONFIG.features.enableGlobalTrade },
+  { label: 'Import', href: '/import/', hidden: !SITE_CONFIG.features.enableImport },
+  { label: 'Certifications', href: '/certifications/' },
+  { label: 'Gallery', href: '/gallery/' },
+  { label: 'Contact', href: '/contact/' },
 ];
 
 const navItems = allNavItems.filter((item) => !item.hidden);
 
+const normalizePath = (p: string) => (p.length > 1 ? p.replace(/\/+$/, '') : '/');
+const normalizedCurrentPath = normalizePath(currentPath);
+
 const isActive = (href: string) => {
-  if (href === '/') return currentPath === '/';
-  return currentPath.startsWith(href);
+  if (href === '/') return normalizedCurrentPath === '/';
+  const target = normalizePath(href);
+  return normalizedCurrentPath === target || normalizedCurrentPath.startsWith(`${target}/`);
 };
 ---
 
@@ -85,7 +89,7 @@ const isActive = (href: string) => {
                 <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-all duration-200 ease-out transform -translate-y-1 group-hover:translate-y-0 absolute top-full left-0 pt-2 w-60 z-50 pointer-events-none group-hover:pointer-events-auto group-focus-within:pointer-events-auto">
                   <div class="bg-white rounded-xl shadow-2xl border border-[#E8E5DC] py-1.5 overflow-hidden ring-1 ring-black/5">
                     {item.children.map((child) => {
-                      const isChildActive = currentPath === child.href;
+                      const isChildActive = normalizedCurrentPath === normalizePath(child.href);
                       return (
                         <a
                           href={child.href}
@@ -129,7 +133,7 @@ const isActive = (href: string) => {
 
         <!-- Request Quote CTA (Tablet & Desktop) -->
         <div class="hidden sm:block">
-          <Button href="/contact" variant="gold" size="sm" class="shadow-md">
+          <Button href="/contact/" variant="gold" size="sm" class="shadow-md">
             Request Quote
           </Button>
         </div>
@@ -194,7 +198,7 @@ const isActive = (href: string) => {
                     href={child.href}
                     class:list={[
                       'block px-3 py-2 rounded text-xs transition-colors',
-                      currentPath === child.href
+                      normalizedCurrentPath === normalizePath(child.href)
                         ? 'text-white font-bold bg-[#183B63]'
                         : 'text-slate-300 hover:text-white hover:bg-[#183B63]/40'
                     ]}
@@ -223,7 +227,7 @@ const isActive = (href: string) => {
       })}
 
       <div class="pt-3 pb-1 border-t border-[#183B63]/80 mt-2">
-        <Button href="/contact" variant="gold" size="md" class="w-full text-center">
+        <Button href="/contact/" variant="gold" size="md" class="w-full text-center">
           Request Trade Quote
         </Button>
       </div>

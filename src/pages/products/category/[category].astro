@@ -5,6 +5,7 @@ import ProductCategoryNavigation from '../../../components/products/ProductCateg
 import ProductGrid from '../../../components/products/ProductGrid.astro';
 import JsonLd from '../../../components/seo/JsonLd.astro';
 import { categories, getProductsByCategory } from '../../../utils/products';
+import { SITE_CONFIG } from '../../../config/site';
 
 export async function getStaticPaths() {
   return categories.map((cat) => ({
@@ -24,7 +25,7 @@ const itemListSchema = {
     '@type': 'ListItem',
     position: idx + 1,
     name: p.data.name,
-    url: `https://shivsahajaoverseas.com/products/${p.data.slug}`,
+    url: `${SITE_CONFIG.siteUrl}/products/${p.data.slug}/`,
   })),
 };
 
@@ -36,19 +37,19 @@ const breadcrumbSchema = {
       '@type': 'ListItem',
       position: 1,
       name: 'Home',
-      item: 'https://shivsahajaoverseas.com/',
+      item: `${SITE_CONFIG.siteUrl}/`,
     },
     {
       '@type': 'ListItem',
       position: 2,
       name: 'Products',
-      item: 'https://shivsahajaoverseas.com/products',
+      item: `${SITE_CONFIG.siteUrl}/products/`,
     },
     {
       '@type': 'ListItem',
       position: 3,
       name: category.name,
-      item: `https://shivsahajaoverseas.com/products/category/${category.id}`,
+      item: `${SITE_CONFIG.siteUrl}/products/category/${category.id}/`,
     },
   ],
 };
@@ -69,7 +70,7 @@ const breadcrumbSchema = {
         <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-300 mb-4">
           <a href="/" class="hover:text-white transition-colors">Home</a>
           <span>&rsaquo;</span>
-          <a href="/products" class="hover:text-white transition-colors">Products</a>
+          <a href="/products/" class="hover:text-white transition-colors">Products</a>
           <span>&rsaquo;</span>
           <span class="text-[#CBB482] font-semibold">{category.name}</span>
         </nav>
@@ -111,7 +112,7 @@ const breadcrumbSchema = {
           </p>
         </div>
         <a
-          href={`/contact?commodity=${encodeURIComponent(category.name)}`}
+          href={`/contact/?commodity=${encodeURIComponent(category.name)}`}
           class="inline-flex items-center px-6 py-3 rounded-lg bg-[#102C50] text-white hover:bg-[#183B63] font-semibold text-sm transition-all shadow hover:shadow-md whitespace-nowrap"
         >
           Request Category Quote &rarr;

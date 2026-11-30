@@ -6,21 +6,21 @@ import { SITE_CONFIG } from '../../config/site';
 const currentYear = new Date().getFullYear();
 
 const productCategories = [
-  { name: 'Fresh Fruits', href: '/products/category/fruits' },
-  { name: 'Fresh Vegetables', href: '/products/category/vegetables' },
-  { name: 'Spices & Seasonings', href: '/products/category/spices' },
-  { name: 'Seeds & Pulses', href: '/products/category/seeds-pulses' },
-  { name: 'Grains, Millets & Flour', href: '/products/category/grains-flour' },
-  { name: 'Cotton Commodities', href: '/products/category/cotton' },
+  { name: 'Fresh Fruits', href: '/products/category/fruits/' },
+  { name: 'Fresh Vegetables', href: '/products/category/vegetables/' },
+  { name: 'Spices & Seasonings', href: '/products/category/spices/' },
+  { name: 'Seeds & Pulses', href: '/products/category/seeds-pulses/' },
+  { name: 'Grains, Millets & Flour', href: '/products/category/grains-flour/' },
+  { name: 'Cotton Commodities', href: '/products/category/cotton/' },
 ];
 
 const companyLinks = [
-  { name: 'About Shivsahaja', href: '/about' },
-  ...(SITE_CONFIG.features.enableGlobalTrade ? [{ name: 'Global Trade Operations', href: '/trade' }] : []),
-  ...(SITE_CONFIG.features.enableImport ? [{ name: 'Import Capabilities', href: '/import' }] : []),
-  { name: 'Quality Certifications', href: '/certifications' },
-  { name: 'Facility & Trade Gallery', href: '/gallery' },
-  { name: 'Trade Inquiries', href: '/contact' },
+  { name: 'About Shivsahaja', href: '/about/' },
+  ...(SITE_CONFIG.features.enableGlobalTrade ? [{ name: 'Global Trade Operations', href: '/trade/' }] : []),
+  ...(SITE_CONFIG.features.enableImport ? [{ name: 'Import Capabilities', href: '/import/' }] : []),
+  { name: 'Quality Certifications', href: '/certifications/' },
+  { name: 'Facility & Trade Gallery', href: '/gallery/' },
+  { name: 'Trade Inquiries', href: '/contact/' },
 ];
 ---
 

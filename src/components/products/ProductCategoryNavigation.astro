@@ -37,13 +37,13 @@ const totalCount = allProducts.length;
           class="w-full bg-white border border-[#E8E5DC] text-[#102C50] text-sm font-bold rounded-xl px-4 py-3 pr-10 shadow-sm focus:outline-none focus:ring-2 focus:ring-[#B69A63] appearance-none cursor-pointer"
           aria-label="Filter by Commodity Category"
         >
-          <option value="all" data-href="/products" selected={activeCategory === 'all'}>
+          <option value="all" data-href="/products/" selected={activeCategory === 'all'}>
             All Commodities ({totalCount})
           </option>
           {categoryCounts.map((cat) => (
             <option
               value={cat.id}
-              data-href={`/products/category/${cat.id}`}
+              data-href={`/products/category/${cat.id}/`}
               selected={activeCategory === cat.id}
             >
               {cat.name} ({cat.count})
@@ -79,7 +79,7 @@ const totalCount = allProducts.length;
       >
         <div class="flex items-center gap-2 sm:gap-3 min-w-max px-0.5">
           <a
-            href="/products"
+            href="/products/"
             data-category-pill="all"
             data-active={activeCategory === 'all' ? 'true' : 'false'}
             class="category-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border inline-flex items-center gap-2 flex-shrink-0 whitespace-nowrap cursor-pointer select-none"
@@ -94,7 +94,7 @@ const totalCount = allProducts.length;
             const isActive = activeCategory === cat.id;
             return (
               <a
-                href={`/products/category/${cat.id}`}
+                href={`/products/category/${cat.id}/`}
                 data-category-pill={cat.id}
                 data-active={isActive ? 'true' : 'false'}
                 class="category-pill px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border inline-flex items-center gap-2 flex-shrink-0 whitespace-nowrap cursor-pointer select-none"

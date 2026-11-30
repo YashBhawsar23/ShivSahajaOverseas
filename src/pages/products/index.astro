@@ -20,7 +20,7 @@ const itemListSchema = {
     '@type': 'ListItem',
     position: idx + 1,
     name: p.data.name,
-    url: `https://shivsahajaoverseas.com/products/${p.data.slug}`,
+    url: `${SITE_CONFIG.siteUrl}/products/${p.data.slug}/`,
   })),
 };
 
@@ -32,13 +32,13 @@ const breadcrumbSchema = {
       '@type': 'ListItem',
       position: 1,
       name: 'Home',
-      item: 'https://shivsahajaoverseas.com/',
+      item: `${SITE_CONFIG.siteUrl}/`,
     },
     {
       '@type': 'ListItem',
       position: 2,
       name: 'Products',
-      item: 'https://shivsahajaoverseas.com/products',
+      item: `${SITE_CONFIG.siteUrl}/products/`,
     },
   ],
 };
@@ -104,7 +104,7 @@ const breadcrumbSchema = {
         </p>
         <div class="pt-2">
           <a
-            href="/contact"
+            href="/contact/"
             class="inline-flex items-center px-6 py-3 rounded-lg bg-[#102C50] text-white hover:bg-[#183B63] font-semibold text-sm transition-all shadow hover:shadow-md"
           >
             Submit Custom Sourcing Request &rarr;

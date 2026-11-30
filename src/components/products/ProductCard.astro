@@ -38,7 +38,7 @@ const tradeTypeBadgeClass = tradeTypeBadgeClasses[data.tradeType] || 'bg-emerald
     data-category={data.category}
     data-trade-type={data.tradeType}
   >
-    <a href={`/products/${data.slug}`} class="block flex-1 flex flex-col">
+    <a href={`/products/${data.slug}/`} class="block flex-1 flex flex-col">
       <!-- Card Image -->
       <div class="relative aspect-4/3 w-full bg-slate-100 overflow-hidden">
         <img
@@ -107,7 +107,7 @@ const tradeTypeBadgeClass = tradeTypeBadgeClasses[data.tradeType] || 'bg-emerald
   <div class="p-5 flex-1 flex flex-col justify-between">
     <div>
       <h3 class="text-lg font-bold text-[#102C50] group-hover:text-[#B69A63] transition-colors line-clamp-1">
-        <a href={`/products/${data.slug}`} class="focus:outline-none">
+        <a href={`/products/${data.slug}/`} class="focus:outline-none">
           {data.name}
         </a>
       </h3>
@@ -126,7 +126,7 @@ const tradeTypeBadgeClass = tradeTypeBadgeClasses[data.tradeType] || 'bg-emerald
     <!-- Actions -->
     <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-2">
       <a
-        href={`/products/${data.slug}`}
+        href={`/products/${data.slug}/`}
         class="inline-flex items-center text-xs font-bold text-[#102C50] hover:text-[#B69A63] transition-colors group/link"
       >
         <span>View Details</span>
@@ -136,7 +136,7 @@ const tradeTypeBadgeClass = tradeTypeBadgeClasses[data.tradeType] || 'bg-emerald
       </a>
 
       <a
-        href={`/contact?commodity=${encodeURIComponent(data.name)}`}
+        href={`/contact/?commodity=${encodeURIComponent(data.name)}`}
         class="inline-flex items-center px-3 py-1.5 text-xs font-semibold rounded-md bg-[#183B63] hover:bg-[#102C50] text-white shadow-sm transition-colors"
       >
         Inquire Now

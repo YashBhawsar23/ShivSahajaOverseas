@@ -54,7 +54,7 @@ const aboutPageSchema = {
   '@context': 'https://schema.org',
   '@type': 'AboutPage',
   name: 'About Shivsahaja Overseas',
-  url: 'https://shivsahajaoverseas.com/about',
+  url: `${SITE_CONFIG.siteUrl}/about/`,
   description: 'Corporate profile, heritage, quality commitments, and agricultural sourcing capabilities of Shivsahaja Overseas.',
 };
 
@@ -63,7 +63,7 @@ const organizationSchema = {
   '@type': 'Corporation',
   name: SITE_CONFIG.legalName,
   url: SITE_CONFIG.siteUrl,
-  logo: 'https://shivsahajaoverseas.com/images/og-banner.png',
+  logo: `${SITE_CONFIG.siteUrl}/images/og-banner.png`,
   description: 'Premier Indian agricultural export enterprise supplying verified fresh fruits, vegetables, spices, grains, pulses, and cotton worldwide.',
   email: SITE_CONFIG.contact.email,
   address: getPostalAddressSchema(),
@@ -111,10 +111,10 @@ const organizationSchema = {
             Shivsahaja Overseas was established to address these precise challenges. We combine deep roots in rural Indian agricultural markets with modern corporate supply chain discipline, transparent contractual terms, and rigorous pre-shipment quality verification.
           </p>
           <div class="pt-2 flex items-center gap-4">
-            <Button href="/products" variant="primary" size="md">
+            <Button href="/products/" variant="primary" size="md">
               Browse Commodity Catalogue
             </Button>
-            <Button href="/contact" variant="outline" size="md">
+            <Button href="/contact/" variant="outline" size="md">
               Inquire with Trade Desk
             </Button>
           </div>

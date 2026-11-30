@@ -2,5 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://shivsahajaoverseas.com/sitemap-index.xml
-Sitemap: https://shivsahajaoverseas.com/sitemap.xml
+Sitemap: https://www.shivsahajaoverseas.com/sitemap-index.xml

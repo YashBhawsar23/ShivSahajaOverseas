@@ -18,7 +18,7 @@ const organizationSchema = {
   name: SITE_CONFIG.legalName,
   legalName: SITE_CONFIG.legalName,
   url: SITE_CONFIG.siteUrl,
-  logo: 'https://shivsahajaoverseas.com/images/og-banner.png',
+  logo: `${SITE_CONFIG.siteUrl}/images/og-banner.png`,
   description: 'Premier Indian agricultural export enterprise supplying verified fresh fruits, vegetables, spices, grains, pulses, and cotton.',
   email: SITE_CONFIG.contact.email,
   address: getPostalAddressSchema(),
@@ -34,7 +34,7 @@ const webSiteSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: 'Shivsahaja Overseas',
-  url: 'https://shivsahajaoverseas.com',
+  url: `${SITE_CONFIG.siteUrl}/`,
 };
 ---
 

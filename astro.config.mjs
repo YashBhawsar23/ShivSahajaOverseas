@@ -6,7 +6,8 @@ import { SITE_CONFIG } from './src/config/site';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://shivsahajaoverseas.com',
+  site: SITE_CONFIG.siteUrl,
+  trailingSlash: 'always',
   output: 'static',
   adapter: vercel(),
   integrations: [
@@ -15,7 +16,7 @@ export default defineConfig({
       priority: 0.7,
       lastmod: new Date(),
       filter: (page) => {
-        const pathname = new URL(page, 'https://shivsahajaoverseas.com').pathname.replace(/\/+$/, '') || '/';
+        const pathname = new URL(page, SITE_CONFIG.siteUrl).pathname.replace(/\/+$/, '') || '/';
         if (!SITE_CONFIG.features.enableImport && pathname === '/import') {
           return false;
         }

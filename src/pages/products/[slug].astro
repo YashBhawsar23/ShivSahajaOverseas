@@ -8,6 +8,7 @@ import RelatedProducts from '../../components/products/RelatedProducts.astro';
 import JsonLd from '../../components/seo/JsonLd.astro';
 import { getAllProducts, getCategoryDetails } from '../../utils/products';
 import { render } from 'astro:content';
+import { SITE_CONFIG } from '../../config/site';
 
 export async function getStaticPaths() {
   const products = await getAllProducts();
@@ -27,11 +28,12 @@ const productSchema = {
   '@type': 'Product',
   name: data.name,
   description: data.shortDescription,
-  image: data.image.startsWith('http') ? data.image : `https://shivsahajaoverseas.com${data.image}`,
+  image: data.image.startsWith('http') ? data.image : `${SITE_CONFIG.siteUrl}${data.image}`,
+  url: `${SITE_CONFIG.siteUrl}/products/${data.slug}/`,
   category: categoryInfo?.name || data.category,
   brand: {
     '@type': 'Brand',
-    name: 'Shivsahaja Overseas',
+    name: SITE_CONFIG.legalName,
   },
   sku: data.hsCode || data.slug,
   mpn: data.hsCode || data.slug,
@@ -41,19 +43,22 @@ const productSchema = {
   },
   offers: {
     '@type': 'Offer',
-    priceCurrency: 'USD',
-    price: '0.00',
-    priceSpecification: {
-      '@type': 'UnitPriceSpecification',
-      price: '0.00',
-      priceCurrency: 'USD',
-      name: 'Commercial wholesale rate on application (Incoterms: FOB / CIF / CFR)',
-    },
+    url: `${SITE_CONFIG.siteUrl}/products/${data.slug}/`,
     availability: 'https://schema.org/InStock',
     itemCondition: 'https://schema.org/NewCondition',
+    businessFunction: 'http://purl.org/goodrelations/v1#Sell',
+    ...(data.moq
+      ? {
+          eligibleQuantity: {
+            '@type': 'QuantitativeValue',
+            name: data.moq,
+          },
+        }
+      : {}),
     seller: {
       '@type': 'Organization',
-      name: 'Shivsahaja Overseas',
+      name: SITE_CONFIG.legalName,
+      url: SITE_CONFIG.siteUrl,
     },
     description: 'B2B commercial wholesale quotation available upon inquiry based on Incoterms (FOB/CIF/CFR).',
   },
@@ -67,25 +72,25 @@ const breadcrumbSchema = {
       '@type': 'ListItem',
       position: 1,
       name: 'Home',
-      item: 'https://shivsahajaoverseas.com/',
+      item: `${SITE_CONFIG.siteUrl}/`,
     },
     {
       '@type': 'ListItem',
       position: 2,
       name: 'Products',
-      item: 'https://shivsahajaoverseas.com/products',
+      item: `${SITE_CONFIG.siteUrl}/products/`,
     },
     {
       '@type': 'ListItem',
       position: 3,
       name: categoryInfo?.name || data.category,
-      item: `https://shivsahajaoverseas.com/products/category/${data.category}`,
+      item: `${SITE_CONFIG.siteUrl}/products/category/${data.category}/`,
     },
     {
       '@type': 'ListItem',
       position: 4,
       name: data.name,
-      item: `https://shivsahajaoverseas.com/products/${data.slug}`,
+      item: `${SITE_CONFIG.siteUrl}/products/${data.slug}/`,
     },
   ],
 };
@@ -114,9 +119,9 @@ const whatsappUrl = `https://wa.me/${defaultPhone}?text=${encodeURIComponent(waM
       <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-1.5 sm:gap-2 text-xs text-slate-500">
         <a href="/" class="hover:text-[#102C50] transition-colors">Home</a>
         <span class="text-slate-300">&rsaquo;</span>
-        <a href="/products" class="hover:text-[#102C50] transition-colors">Products</a>
+        <a href="/products/" class="hover:text-[#102C50] transition-colors">Products</a>
         <span class="text-slate-300">&rsaquo;</span>
-        <a href={`/products/category/${data.category}`} class="hover:text-[#102C50] transition-colors">
+        <a href={`/products/category/${data.category}/`} class="hover:text-[#102C50] transition-colors">
           {categoryInfo?.name || data.category}
         </a>
         <span class="text-slate-300">&rsaquo;</span>
@@ -207,7 +212,7 @@ const whatsappUrl = `https://wa.me/${defaultPhone}?text=${encodeURIComponent(waM
         </a>
 
         <a
-          href={`/contact?commodity=${encodeURIComponent(data.name)}`}
+          href={`/contact/?commodity=${encodeURIComponent(data.name)}`}
           class="inline-flex items-center justify-center p-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-[#102C50] transition-colors"
           aria-label="Direct Contact Form"
           title="Direct Contact"

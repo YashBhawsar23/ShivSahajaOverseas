@@ -5,6 +5,7 @@ import SectionHeader from '../components/common/SectionHeader.astro';
 import Button from '../components/common/Button.astro';
 import JsonLd from '../components/seo/JsonLd.astro';
 import CertificateFrames from '../components/certifications/CertificateFrames.astro';
+import { SITE_CONFIG } from '../config/site';
 
 const standards = [
   {
@@ -55,7 +56,7 @@ const certificationsSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
   name: 'Certifications & Regulatory Adherence',
-  url: 'https://shivsahajaoverseas.com/certifications',
+  url: `${SITE_CONFIG.siteUrl}/certifications/`,
   description: 'Quality compliance and statutory export standards governing Shivsahaja Overseas including APEDA, FSSAI, Spices Board, DGFT, and NPPO.',
 };
 ---
@@ -129,7 +130,7 @@ const certificationsSchema = {
             Per-consignment Phytosanitary Certificates, Chamber Certificate of Origin (COO), and third-party SGS/Intertek reports are provided for every order.
           </p>
         </div>
-        <Button href="/contact" variant="gold" size="md" class="flex-shrink-0">
+        <Button href="/contact/" variant="gold" size="md" class="flex-shrink-0">
           Request Compliance Documents &rarr;
         </Button>
       </div>
