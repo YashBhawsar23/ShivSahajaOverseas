@@ -34,7 +34,7 @@ const KNOWN_IMAGE_DIMENSIONS: Record<string, ImageDimensions> = {
   '/images/products/kabuli-chana.webp': { width: 1376, height: 1032 },
   '/images/products/kalipatti-sapota.webp': { width: 1000, height: 750 },
   '/images/products/maize-corn-flour.webp': { width: 1000, height: 1000 },
-  '/images/products/mix-pulses.webp': { width: 500, height: 333 },
+  '/images/products/pulses.webp': { width: 500, height: 333 },
   '/images/products/noor-jahan-mango.webp': { width: 1000, height: 750 },
   '/images/products/onion.webp': { width: 1000, height: 706 },
   '/images/products/red-chilli-powder.webp': { width: 1024, height: 1024 },
