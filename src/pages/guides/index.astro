@@ -68,7 +68,7 @@ const breadcrumbSchema = {
           const dims = getImageDimensions(guide.data.image);
           return (
             <article class="group bg-white rounded-2xl border border-[#E8E5DC] shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col">
-              <a href={`/guides/${guide.data.slug}/`} class="block relative aspect-16/9 bg-slate-100 overflow-hidden">
+              <a href={`/guides/${guide.data.slug}/`} class="block relative aspect-4/3 bg-slate-100 overflow-hidden">
                 <img
                   src={guide.data.image}
                   alt={`${guide.data.title} - B2B export reference guide`}
@@ -79,10 +79,10 @@ const breadcrumbSchema = {
                   class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                 />
                 <div class="absolute top-3 left-3 flex items-center gap-2">
-                  <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-[#102C50]/90 text-[#CBB482] uppercase tracking-wider backdrop-blur-sm">
+                  <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-[#102C50] text-[#CBB482] uppercase tracking-wider shadow-sm">
                     {guide.data.category}
                   </span>
-                  <span class="px-2.5 py-1 rounded-md text-[11px] font-semibold bg-white/90 text-[#102C50] backdrop-blur-sm">
+                  <span class="px-2.5 py-1 rounded-md text-[11px] font-semibold bg-white text-[#102C50] shadow-sm">
                     {guide.data.readTime}
                   </span>
                 </div>

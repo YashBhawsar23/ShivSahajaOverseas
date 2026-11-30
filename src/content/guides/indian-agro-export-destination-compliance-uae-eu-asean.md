@@ -5,7 +5,7 @@ category: "Market Access"
 summary: "Destination regulatory checklist covering EU MRL & Non-GMO rules, UAE/GCC Municipality & shelf-life mandates, and ASEAN phytosanitary rules for Indian imports."
 publishedDate: "2026-11-30"
 readTime: "5 min read"
-image: "/images/about/maritime-container-terminal.webp"
+image: "/images/gallery/kabuli-chana-sorting-bagging.webp"
 relatedProducts:
   - "kabuli-chana"
   - "soybean"
