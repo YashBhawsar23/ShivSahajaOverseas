@@ -32,21 +32,29 @@ const milestones = [
     year: 'Direct Origin Sourcing',
     title: 'Agricultural Belts of Western & Central India',
     desc: 'Strategic partnerships established with farmers and ginning clusters across Maharashtra, Gujarat, Madhya Pradesh, and Andhra Pradesh.',
+    href: '/products/',
+    linkLabel: 'Browse All Commodities',
   },
   {
     year: 'Quality & Sorting',
     title: 'Multi-Stage Mechanical & Optical Cleaning',
     desc: 'Deployment of gravity separators and high-precision Sortex optical color sorters delivering up to 99.5% purity grades.',
+    href: '/gallery/',
+    linkLabel: 'View Facility Gallery',
   },
   {
     year: 'Port Operations',
     title: 'Strategic Maritime Logistics Gateways',
     desc: 'Direct logistical linkage to JNPT (Nhava Sheva), Mundra Port, and Hazira Port, ensuring fast customs clearance and predictable voyage times.',
+    href: '/guides/india-fob-cif-jnpt-mundra-reefer-export-guide/',
+    linkLabel: 'Read Port Logistics Guide',
   },
   {
     year: 'Global Expansion',
     title: 'Borderless Commercial Growth',
     desc: 'Serving international buyers across the Middle East, Southeast Asia, Africa, Europe, and beyond under internationally recognized Incoterms.',
+    href: '/certifications/',
+    linkLabel: 'Inspect Trade Credentials',
   },
 ];
 
@@ -202,19 +210,26 @@ const breadcrumbSchema = {
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 relative">
         {milestones.map((ms, idx) => (
-          <div class="p-6 rounded-2xl bg-[#F8F7F3] border border-[#E8E5DC] relative">
-            <div class="w-10 h-10 rounded-xl bg-[#102C50] text-[#B69A63] font-bold text-sm flex items-center justify-center mb-4">
-              {idx + 1}
+          <div class="p-6 rounded-2xl bg-[#F8F7F3] border border-[#E8E5DC] relative flex flex-col justify-between">
+            <div>
+              <div class="w-10 h-10 rounded-xl bg-[#102C50] text-[#B69A63] font-bold text-sm flex items-center justify-center mb-4">
+                {idx + 1}
+              </div>
+              <span class="text-xs font-bold text-[#91753C] uppercase tracking-wider block mb-1">
+                {ms.year}
+              </span>
+              <h3 class="text-base font-bold text-[#102C50] mb-2 leading-snug">
+                {ms.title}
+              </h3>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                {ms.desc}
+              </p>
             </div>
-            <span class="text-xs font-bold text-[#91753C] uppercase tracking-wider block mb-1">
-              {ms.year}
-            </span>
-            <h3 class="text-base font-bold text-[#102C50] mb-2 leading-snug">
-              {ms.title}
-            </h3>
-            <p class="text-xs text-slate-600 leading-relaxed">
-              {ms.desc}
-            </p>
+            <div class="mt-4 pt-3 border-t border-slate-200/60">
+              <a href={ms.href} class="text-xs font-bold text-[#102C50] hover:text-[#91753C] underline decoration-[#B69A63]/60 transition-colors">
+                {ms.linkLabel} &rarr;
+              </a>
+            </div>
           </div>
         ))}
       </div>

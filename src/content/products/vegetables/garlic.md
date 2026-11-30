@@ -24,5 +24,13 @@ seo:
   description: "B2B exporter of fresh high-allicin Indian garlic bulbs. Machine cleaned, cured, and packed in mesh bags for international retail and food processing."
 ---
 
-## Natural Curing & Packing
-Roots shaved flush, stalks trimmed to under 1 cm, and skins air-brushed to remove soil particles before packing into cartons or breathable bags.
+## High-Allicin Mandsaur & Kota Cultivation
+Procured across India's renowned garlic heartlands in Mandsaur/Neemuch (Madhya Pradesh), Kota (Rajasthan), and Saurashtra (Gujarat), our Fresh Indian Garlic comprises dense, multi-cloved bulbs (10 to 18 cloves per bulb) known globally for concentrated allicin aroma and higher solid dry matter compared to high-water alternatives. Available across calibrated diameters (30–40mm, 40–50mm, and 50mm+) in G2, Ooty, and Desi White grades.
+
+## Natural Shade Curing & Root Shaving
+- Harvested bulbs undergo controlled shade curing to seal tight snow-white or purple-streaked outer parchment skins and lock down water loss during maritime transit.
+- Dedicated grading lines clip stems cleanly under 1 cm, shave basal root plates flush, and air-brush away field dust without chemical washing.
+- Cold storage and chilled +0°C reefer transit inhibit premature green sprouting for up to 3 months.
+
+## Reefer Freight & Export Packing
+Supplied at 26 to 28 MT per 40ft reefer container packed cleanly in 10kg, 20kg, or 25kg breathable mesh sacks or vented cartons via Mundra and JNPT. Browse [Fresh Vegetables](/products/category/vegetables/), check [India Reefer Logistics](/guides/india-fob-cif-jnpt-mundra-reefer-export-guide/), or [request size-wise CIF rates](/contact/?commodity=Fresh%20Indian%20Garlic).

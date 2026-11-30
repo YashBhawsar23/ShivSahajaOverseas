@@ -14,6 +14,8 @@ const standards = [
     ministry: 'Ministry of Commerce & Industry, Government of India',
     scope: 'Registration and adherence to export quality norms, packaging requirements, and HortiNet traceability systems for fresh fruits, vegetables, and agro-commodities.',
     verificationStatus: 'Statutory Export Alignment',
+    href: '/products/category/fruits/',
+    linkLabel: 'Explore APEDA Horticultural Fruits',
   },
   {
     code: 'FSSAI',
@@ -21,6 +23,8 @@ const standards = [
     ministry: 'Ministry of Health and Family Welfare, Government of India',
     scope: 'Comprehensive food safety compliance covering hygienic handling, physical-chemical specifications, maximum permissible additive limits, and non-adulteration safeguards.',
     verificationStatus: 'Food Safety Benchmark',
+    href: '/products/category/grains-flour/',
+    linkLabel: 'Explore FSSAI Grains & Flour',
   },
   {
     code: 'SPICES BOARD',
@@ -28,6 +32,8 @@ const standards = [
     ministry: 'Ministry of Commerce & Industry, Government of India',
     scope: 'Mandatory pre-export sampling and chemical analysis for aflatoxins, pesticide residues, and artificial dye markers (Sudan I-IV) across whole and ground spice consignments.',
     verificationStatus: 'Spices Export Compliance',
+    href: '/guides/indian-spices-asta-aflatoxin-compliance/',
+    linkLabel: 'Read Spices ASTA & Aflatoxin Guide',
   },
   {
     code: 'DGFT / IEC',
@@ -35,6 +41,8 @@ const standards = [
     ministry: 'Ministry of Commerce & Industry, Government of India',
     scope: 'Official Import Export Code (IEC) authorization confirming authorized commercial export entity status across all Indian maritime ports and inland container depots.',
     verificationStatus: 'DGFT Registered Entity',
+    href: '/about/',
+    linkLabel: 'View Corporate Profile',
   },
   {
     code: 'PLANT QUARANTINE',
@@ -42,6 +50,8 @@ const standards = [
     ministry: 'Ministry of Agriculture and Farmers Welfare, India',
     scope: 'Official Phytosanitary Inspection and Phytosanitary Certificate (PSC) issuance guaranteeing absence of quarantine pests and foreign weed seeds.',
     verificationStatus: 'Official Quarantine Protocol',
+    href: '/products/category/vegetables/',
+    linkLabel: 'Explore Phytosanitary Vegetables',
   },
   {
     code: 'PRE-SHIPMENT QA',
@@ -49,6 +59,8 @@ const standards = [
     ministry: 'Accredited International Inspection Agencies',
     scope: 'Pre-shipment sampling, container inspection, gross/tare weight witnessing, and Certificate of Analysis (COA) issued according to buyer purchase order specifications.',
     verificationStatus: 'SGS / Intertek Ready',
+    href: '/guides/indian-agro-export-destination-compliance-uae-eu-asean/',
+    linkLabel: 'Read Destination Compliance Guide',
   },
 ];
 
@@ -125,9 +137,15 @@ const breadcrumbSchema = {
               {std.ministry}
             </span>
 
-            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed flex-1">
               {std.scope}
             </p>
+
+            <div class="mt-4 pt-3 border-t border-slate-200/70">
+              <a href={std.href} class="text-xs font-bold text-[#102C50] hover:text-[#91753C] underline decoration-[#B69A63]/60 transition-colors">
+                {std.linkLabel} &rarr;
+              </a>
+            </div>
           </div>
         ))}
       </div>

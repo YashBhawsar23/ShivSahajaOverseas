@@ -73,6 +73,26 @@ const productsCollection = defineCollection({
   }),
 });
 
+const guidesCollection = defineCollection({
+  loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/guides' }),
+  schema: z.object({
+    title: z.string(),
+    slug: z.string(),
+    category: z.string(),
+    summary: z.string(),
+    publishedDate: z.string(),
+    readTime: z.string(),
+    image: z.string(),
+    relatedProducts: z.array(z.string()).default([]),
+    keyTakeaways: z.array(z.string()).default([]),
+    seo: z.object({
+      title: z.string(),
+      description: z.string(),
+    }),
+  }),
+});
+
 export const collections = {
   products: productsCollection,
+  guides: guidesCollection,
 };

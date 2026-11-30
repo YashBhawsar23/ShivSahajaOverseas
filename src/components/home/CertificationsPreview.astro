@@ -8,24 +8,32 @@ const certifications = [
     title: 'Agricultural & Processed Food Export Authority',
     authority: 'Ministry of Commerce & Industry, Govt. of India',
     desc: 'Compliance with export promotion standards, HortiNet farm traceability, and packaging protocols for agricultural commodities.',
+    href: '/products/category/fruits/',
+    linkLabel: 'APEDA Fruits',
   },
   {
     code: 'FSSAI',
     title: 'Food Safety and Standards Authority of India',
     authority: 'Ministry of Health and Family Welfare',
     desc: 'Adherence to comprehensive national food hygiene, physical-chemical purity limits, and sanitary manufacturing standards.',
+    href: '/products/category/grains-flour/',
+    linkLabel: 'Food Grains & Flour',
   },
   {
     code: 'SPICES BOARD',
     title: 'Spices Board of India Compliance',
     authority: 'Ministry of Commerce & Industry, Govt. of India',
     desc: 'Quality certification and mandatory testing for aflatoxins, pesticide residues, and adulterant screening across spice export batches.',
+    href: '/products/category/spices/',
+    linkLabel: 'Spice Exports',
   },
   {
     code: 'DGFT / IEC',
     title: 'Import Export Code (IEC) Registration',
     authority: 'Director General of Foreign Trade, India',
     desc: 'Authorized international trade registration validating legal export status across all Indian maritime ports and airports.',
+    href: '/about/',
+    linkLabel: 'Corporate Profile',
   },
 ];
 ---
@@ -71,11 +79,16 @@ const certifications = [
             </p>
           </div>
 
-          <div class="mt-6 pt-3 border-t border-slate-100 flex items-center gap-1.5 text-[11px] font-bold text-emerald-700">
-            <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
-            </svg>
-            Statutory Export Alignment
+          <div class="mt-6 pt-3 border-t border-slate-100 flex items-center justify-between gap-2 text-[11px] font-bold">
+            <span class="flex items-center gap-1.5 text-emerald-700">
+              <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Statutory Export Alignment
+            </span>
+            <a href={cert.href} class="text-[#102C50] hover:text-[#91753C] underline decoration-[#B69A63]/60 whitespace-nowrap">
+              {cert.linkLabel} &rarr;
+            </a>
           </div>
         </div>
       ))}

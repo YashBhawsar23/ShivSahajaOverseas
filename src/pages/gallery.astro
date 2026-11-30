@@ -12,6 +12,8 @@ const galleryItems = [
     categoryName: 'Fresh Fruits',
     image: '/images/products/bhagwa-pomegranate.webp',
     caption: 'Individual sorting and foam cushioning of fresh Bhagwa pomegranates under APEDA HortiNet export protocol.',
+    href: '/products/pomegranate/',
+    linkLabel: 'View Bhagwa Pomegranate Specs',
   },
   {
     title: 'Grand Nain Cavendish Banana Reefer Stuffing',
@@ -19,6 +21,8 @@ const galleryItems = [
     categoryName: 'Fresh Fruits',
     image: '/images/gallery/cavendish-banana-reefer-loading.webp',
     caption: 'Vacuum-sealed cartons of G9 Cavendish bananas loaded into 40ft Controlled Atmosphere (CA) reefer containers at +13.5°C.',
+    href: '/products/banana/',
+    linkLabel: 'View Cavendish Banana Specs',
   },
   {
     title: 'Nashik Red Onion Sorting & Leno Bag Packing',
@@ -26,6 +30,8 @@ const galleryItems = [
     categoryName: 'Fresh Vegetables',
     image: '/images/products/onion.webp',
     caption: 'Cured and stem-cut Nashik red onions graded into 45mm+ and 55mm+ sizes in ventilated mesh leno bags.',
+    href: '/products/onion/',
+    linkLabel: 'View Nashik Onion Specs',
   },
   {
     title: 'Sortex Cleaning & Purity Grader',
@@ -33,6 +39,8 @@ const galleryItems = [
     categoryName: 'Spices & Processing',
     image: '/images/gallery/sortex-spices-processing.webp',
     caption: 'High-speed optical color sorters separating discolored pods and seeds from premium Guntur red chilli and turmeric batches.',
+    href: '/products/red-chilli/',
+    linkLabel: 'View Dry Red Chilli Specs',
   },
   {
     title: 'Spice Cryogenic Pin-Milling',
@@ -40,6 +48,8 @@ const galleryItems = [
     categoryName: 'Spices & Processing',
     image: '/images/products/turmeric-powder.webp',
     caption: 'Low-temperature cryogenic milling of Salem turmeric fingers preserving volatile oils and natural curcuminoids.',
+    href: '/products/turmeric-powder/',
+    linkLabel: 'View Turmeric Powder Specs',
   },
   {
     title: 'Kabuli Chana Color Sorting & Bagging',
@@ -47,6 +57,8 @@ const galleryItems = [
     categoryName: 'Seeds & Pulses',
     image: '/images/gallery/kabuli-chana-sorting-bagging.webp',
     caption: 'Export bagging of jumbo count Kabuli Chana into 25kg PP bags with custom buyer markings.',
+    href: '/products/kabuli-chana/',
+    linkLabel: 'View Kabuli Chana Specs',
   },
   {
     title: 'Milling Wheat & Grain Warehousing',
@@ -54,6 +66,8 @@ const galleryItems = [
     categoryName: 'Grains & Pulses',
     image: '/images/products/indian-milling-wheat.webp',
     caption: 'Moisture-controlled grain silo storage and aspirator pre-cleaning for hard amber milling wheat.',
+    href: '/products/wheat-grain/',
+    linkLabel: 'View Milling Wheat Specs',
   },
   {
     title: 'Raw Cotton Ginning & Baling',
@@ -61,6 +75,8 @@ const galleryItems = [
     categoryName: 'Cotton & Fibers',
     image: '/images/products/bengal-deshi-cotton.webp',
     caption: 'Hydraulically pressed Shankar-6 cotton bales prepared for container stuffing at our contracted ginning partner facility in Gujarat.',
+    href: '/products/indian-cotton/',
+    linkLabel: 'View Raw Cotton Specs',
   },
   {
     title: 'Deepwater Container Terminal Drayage',
@@ -68,6 +84,8 @@ const galleryItems = [
     categoryName: 'Port Logistics',
     image: '/images/gallery/jnpt-container-terminal-drayage.webp',
     caption: 'Containerized vessel loading operations at JNPT (Nhava Sheva Port), executing weekly scheduled departures to the Middle East and Europe.',
+    href: '/guides/india-fob-cif-jnpt-mundra-reefer-export-guide/',
+    linkLabel: 'Read JNPT & Mundra Logistics Guide',
   },
 ].map((item) => ({ ...item, dims: getImageDimensions(item.image) }));
 
@@ -200,7 +218,9 @@ const breadcrumbSchema = {
                   <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
                   Active Operation
                 </span>
-                <span class="font-mono text-slate-400">Shivsahaja Overseas</span>
+                <a href={item.href} class="font-bold text-[#102C50] hover:text-[#91753C] underline decoration-[#B69A63]/60 transition-colors">
+                  {item.linkLabel} &rarr;
+                </a>
               </div>
             </div>
           </div>

@@ -24,5 +24,12 @@ seo:
   description: "High essential oil coriander powder exported globally by Shivsahaja Overseas. Spices Board aligned, microbial tested and Sortex-cleaned origin."
 ---
 
-## Quality Assurance
-Cryogenically milled at low temperatures to prevent heat degradation of delicate volatile aromatics.
+## Eagle & Scoop Seed Cryogenic Milling
+Milled from aromatic green-tinged Eagle and Scoop variety coriander seeds harvested in Rajasthan (Kota/Baran), Madhya Pradesh, and Gujarat, Shivsahaja Overseas Coriander Powder balances citrusy-herbal aroma with mild natural warmth. Unlike high-friction hammer mills that flash-boil delicate terpenes, our cryogenic cold-grinding chambers keep temperatures low to protect minimum 0.35% v/w essential linalool volatile oils.
+
+## Spices Board Alignment & Sieve Calibration
+- Whole seeds pass through Sortex cameras, magnetic separators, and destoners prior to milling, verifying 95% fineness through a 500-micron sieve, moisture under 9.5%, and acid-insoluble ash below 1.25%.
+- Batch lab analysis under Spices Board / FSSAI criteria confirms absence of adulterants, total plate count compliance, and pesticide MRL alignment.
+
+## Vapor-Barrier Packing & Bulk Orders
+Sealed cleanly inside 25kg multi-ply polypropylene bags lined with LDPE vapor-barrier sleeves loading 15 MT per 20ft FCL container from Mundra or Nhava Sheva. Review [Indian Spice Compliance Standards](/guides/indian-spices-asta-aflatoxin-compliance/), browse [Indian Spices](/products/category/spices/), or [request custom grind quotes](/contact/?commodity=Coriander%20Powder).

@@ -24,5 +24,13 @@ seo:
   description: "Source export-quality seasonal Indian Badam (Banganapalli) mangoes directly with Shivsahaja Overseas. APEDA certified packhouse grading with fast logistics."
 ---
 
-## Phytosanitary Protocol
-Processed through government-approved irradiation or vapor-heat treatment facilities to comply with US, Japan, South Korea, and Australian quarantine mandates.
+## Heritage Cultivar & Orchard Selection
+Recognized across international gourmet trade as the golden Banaganapalli / Badami mango from Andhra Pradesh and Karnataka, this late-spring cultivar yields oblong, thin-skinned fruit weighing 250g to 350g with completely fiberless, deep golden pulp and 17.0° to 20.0° Brix sweetness. Orchards follow Good Agricultural Practices with careful pedicel-attached harvesting to prevent natural latex sap burn and surface blemishes.
+
+## Phytosanitary Quarantine & Export Treatment
+- Fruit lots run through APEDA-accredited packhouses equipped for Hot Water Treatment (HWT), Vapor Heat Treatment (VHT), or quarantine irradiation tailored to destination protocols across the Middle East, Europe, the UK, Japan, and North America.
+- Pre-shipment inspection validates TSS maturity, blemish-free skin uniformity, and MRL residue compliance alongside official NPPO Phytosanitary Certification.
+- Each fruit is cushioned inside individual foam net sleeves within rigid 3kg or 4.5kg vented CFB cartons.
+
+## Seasonal Window & Air/Sea Logistics
+Peak export availability spans April through June, dispatched via air cargo parcels (from 1,500 kg MOQ) or controlled-atmosphere reefer containers. Review cold-chain protocols in our [India Reefer Export Logistics Guide](/guides/india-fob-cif-jnpt-mundra-reefer-export-guide/), explore [Fresh Fruits](/products/category/fruits/), or [reserve seasonal allocation](/contact/?commodity=Fresh%20Badam%20Mango).

@@ -26,10 +26,13 @@ seo:
   description: "Source high-micronaire Bengal Deshi cotton directly from India with Shivsahaja Overseas. Premium coarse cotton bales for surgical and industrial use."
 ---
 
-## Commodity Overview
-Bengal Deshi Cotton represents a historic Indian fiber heritage, recognized for its rough handle, low lint neps, and exceptional absorbency when processed. 
+## Commodity Overview & Ginning Standards
+Bengal Deshi Cotton represents an established Indian short-staple fiber valued globally for its coarse handle, low lint neps, and high absorption capacity once scoured and bleached. Harvested across Rajasthan, Punjab, and Haryana ginning clusters from October through March, our consignments are processed on calibrated roller and saw gins to preserve native micronaire strength (6.5 to 8.0 NCL) while keeping trash content strictly below 3.0%.
 
-## Processing & Packing
-- Fully ginned using modern saw-gins and roller-gins.
-- Stringently screened for foreign matter and polypropylene contamination.
-- Standardized bale wrapping with rust-proof steel strapping.
+## Contamination Screening & Processing
+- Multi-stage pre-cleaning and manual sorting floors eliminate polypropylene ribbons, jute threads, and foreign plant matter prior to baling.
+- Every lot undergoes moisture equilibrium verification (max 8.5%) and HVI parameter sampling for staple length (15mm to 18mm) and tenacity (15 to 18 GPT).
+- Bales are hydraulically compressed to standard export density (~170 kg per bale), fully wrapped in breathable HDPE cloth, and secured with corrosion-resistant strapping.
+
+## Export Logistics & Buyer Procurement
+Containerized cargo loads ~160 bales (~27 MT) per 40ft High Cube container via Mundra, Pipavav, or Nhava Sheva under FOB, CIF, or CFR Incoterms 2020. Review our [Indian Cotton Export Guide](/guides/shankar-6-vs-bengal-deshi-cotton-export-guide/), inspect our [Raw Cotton Category](/products/category/cotton/), or [request a commercial Proforma Invoice](/contact/?commodity=Bengal%20Deshi%20Cotton).

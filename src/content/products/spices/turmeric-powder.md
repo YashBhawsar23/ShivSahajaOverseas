@@ -25,5 +25,12 @@ seo:
   description: "Exporting high-curcumin Indian turmeric powder from Salem and Nizamabad. FSSAI & Spices Board tested for vibrant color and natural curcumin purity."
 ---
 
-## Natural Therapeutic & Culinary Value
-We verify curcuminoid profiles via HPLC testing, ensuring authentic nutritional potency and radiant color for food processors and nutraceutical brands.
+## Curcumin-Rich Salem & Nizamabad Origin
+Manufactured from single-origin, boiled, and polished golden rhizomes sourced directly from Salem (Tamil Nadu), Nizamabad (Telangana), and Sangli (Maharashtra), our Turmeric Powder provides reliable culinary brilliance and high natural curcuminoid content (standard 3.0% to 4.5%, with specialized Alleppey/Salem grades up to 5.0%). Controlled low-heat pin milling safeguards natural volatile turmerone oils without scorching delicate ochre tones.
+
+## HPLC Potency & Heavy-Metal Testing
+- Accredited laboratories run HPLC curcumin verification alongside heavy-metal and chemical screening guaranteeing complete absence of lead chromate, Metanil yellow, and Salmonella (absent in 25g).
+- Moisture below 9.0% and total ash under 7.0% meet rigorous food processor, seasoning mixer, and nutraceutical extract specifications.
+
+## Export Packing & Ocean Transit
+Loaded cleanly in 25kg or 50kg multiwall Kraft paper sacks with airtight food-grade LDPE liners at 18 MT per 20ft container through Chennai, Mundra, or Nhava Sheva. Check [Spices Board Compliance](/guides/indian-spices-asta-aflatoxin-compliance/), view [Spices](/products/category/spices/), or [request HPLC test reports](/contact/?commodity=Turmeric%20Powder).

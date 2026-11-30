@@ -1,0 +1,134 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Container from '../../components/common/Container.astro';
+import Button from '../../components/common/Button.astro';
+import JsonLd from '../../components/seo/JsonLd.astro';
+import { getAllGuides } from '../../utils/guides';
+import { getImageDimensions } from '../../utils/imageDimensions';
+import { SITE_CONFIG } from '../../config/site';
+
+const guides = await getAllGuides();
+
+const collectionSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'Shivsahaja Overseas B2B Export Guides & Trade Specifications',
+  url: `${SITE_CONFIG.siteUrl}/guides/`,
+  description:
+    'Technical export guides covering Indian cotton bale specifications, spice ASTA and aflatoxin compliance, reefer cold-chain logistics, and destination customs rules.',
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_CONFIG.siteUrl}/` },
+    { '@type': 'ListItem', position: 2, name: 'Export Guides', item: `${SITE_CONFIG.siteUrl}/guides/` },
+  ],
+};
+---
+
+<BaseLayout
+  title="B2B Agro Export Guides & Trade Specs | Shivsahaja"
+  description="Technical B2B guides on Indian cotton bales, Guntur Teja S17 spices ASTA/aflatoxin standards, JNPT/Mundra reefer logistics, and UAE, EU & ASEAN compliance."
+>
+  <JsonLd slot="head" schema={collectionSchema} />
+  <JsonLd slot="head" schema={breadcrumbSchema} />
+
+  <!-- Hero Section -->
+  <section class="py-16 sm:py-20 bg-gradient-to-b from-[#102C50] to-[#183B63] text-white">
+    <Container>
+      <div class="max-w-3xl">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-300 mb-4">
+          <a href="/" class="hover:text-white transition-colors">Home</a>
+          <span>&rsaquo;</span>
+          <span class="text-[#CBB482] font-semibold">Export Buyer Guides</span>
+        </nav>
+
+        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#B69A63]/20 border border-[#B69A63]/40 text-[#CBB482] text-xs font-bold uppercase tracking-wider mb-4">
+          Technical Trade Resources &bull; Buyer Playbooks
+        </span>
+
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
+          Indian Export Specifications &amp; <span class="text-[#B69A63]">Buyer Guides</span>
+        </h1>
+
+        <p class="mt-4 text-base sm:text-lg text-slate-200 leading-relaxed font-light">
+          Practical technical playbooks prepared for procurement managers, commodity importers, and quality assurance teams sourcing agricultural cargo and cotton from India.
+        </p>
+      </div>
+    </Container>
+  </section>
+
+  <!-- Guides Grid -->
+  <section class="py-16 bg-[#F8F7F3] border-b border-[#E8E5DC]">
+    <Container>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        {guides.map((guide) => {
+          const dims = getImageDimensions(guide.data.image);
+          return (
+            <article class="group bg-white rounded-2xl border border-[#E8E5DC] shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col">
+              <a href={`/guides/${guide.data.slug}/`} class="block relative aspect-16/9 bg-slate-100 overflow-hidden">
+                <img
+                  src={guide.data.image}
+                  alt={`${guide.data.title} - B2B export reference guide`}
+                  width={dims.width}
+                  height={dims.height}
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                />
+                <div class="absolute top-3 left-3 flex items-center gap-2">
+                  <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-[#102C50]/90 text-[#CBB482] uppercase tracking-wider backdrop-blur-sm">
+                    {guide.data.category}
+                  </span>
+                  <span class="px-2.5 py-1 rounded-md text-[11px] font-semibold bg-white/90 text-[#102C50] backdrop-blur-sm">
+                    {guide.data.readTime}
+                  </span>
+                </div>
+              </a>
+
+              <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-5">
+                <div class="space-y-2.5">
+                  <h2 class="text-xl font-extrabold text-[#102C50] group-hover:text-[#91753C] transition-colors leading-snug">
+                    <a href={`/guides/${guide.data.slug}/`}>{guide.data.title}</a>
+                  </h2>
+                  <p class="text-sm text-slate-600 leading-relaxed">
+                    {guide.data.summary}
+                  </p>
+                </div>
+
+                <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
+                  <a href={`/guides/${guide.data.slug}/`} class="text-[#102C50] hover:text-[#91753C] underline decoration-[#B69A63]/60">
+                    Read Full Technical Guide &rarr;
+                  </a>
+                  <a href="/contact/" class="text-slate-600 hover:text-[#102C50]">
+                    Request Quote
+                  </a>
+                </div>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+
+      <!-- Bottom Resource Banner -->
+      <div class="mt-14 p-6 sm:p-8 rounded-2xl bg-[#102C50] text-white shadow-xl flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div class="space-y-1 text-center sm:text-left">
+          <h2 class="text-lg sm:text-xl font-bold text-[#CBB482]">Need Product Samples, Lab Test Reports, or CIF Port Rates?</h2>
+          <p class="text-xs sm:text-sm text-slate-300">
+            Browse our 26-commodity export directory or send your purchase specifications to our Khargone trade desk.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-3 flex-shrink-0">
+          <Button href="/products/" variant="outline-light" size="md">
+            Browse Commodities
+          </Button>
+          <Button href="/contact/" variant="gold" size="md">
+            Contact Trade Desk &rarr;
+          </Button>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

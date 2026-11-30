@@ -25,5 +25,12 @@ seo:
   description: "Exporting premium purity red chilli powder directly from Guntur spice hubs. Zero adulteration, laboratory certified for international food processors."
 ---
 
-## Natural Pungency & Color
-Sourced from audited farmer collectives with integrated pest management (IPM) to meet stringent EU, USFDA, and GCC food safety specifications.
+## Guntur Sannam & Byadgi Color-Heat Balancing
+Processed from stemless, sun-dried Guntur Sannam (S10/334) chillies paired with deep-colored Byadgi pods from Andhra Pradesh and Karnataka, our Red Chilli Powder delivers reliable natural crimson saturation (80 to 120 ASTA) and tuned heat profiles (25,000 to 45,000 Scoville Heat Units). Pre-grinding lines deploy air classifiers, destoners, and magnetic drums before cold-pin milling protects capsanthin pigments and capsaicin potency.
+
+## Zero Sudan Dye & Aflatoxin Compliance
+- Mandatory batch testing verifies zero artificial dyes (Sudan I–IV absent / non-detectable) and compliance with strict EU, USFDA, and GCC pesticide MRL and aflatoxin (< 5 to 10 PPB) rules.
+- Moisture is capped at max 9.0% with total ash under 8.0%, preventing caking and microbial spoilage across humid maritime legs.
+
+## Bulk Packaging & Container Dispatch
+Exported cleanly in 25kg or 50kg food-grade poly-lined paper sacks (or custom 1kg/5kg pouches) at 18 MT per 20ft FCL container via Chennai, Krishnapatnam, or Nhava Sheva. Read our [ASTA & Aflatoxin Spice Export Guide](/guides/indian-spices-asta-aflatoxin-compliance/), explore [Whole Red Chilli](/products/red-chilli/), or [request batch COA & quotes](/contact/?commodity=Red%20Chilli%20Powder).

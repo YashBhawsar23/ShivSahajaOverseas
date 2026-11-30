@@ -25,5 +25,13 @@ seo:
   description: "Exporting machine-cleaned and Sortex-graded Indian Kabuli Chana chickpeas in 42/44, 44/46, and 58/60 bold counts to international food buyers."
 ---
 
-## Grading & Size Consistency
-Every consignment passes through optical color sorting cameras to eliminate stained, green, or insect-damaged seeds.
+## Sortex Caliber Grading & Culinary Texture
+Cultivated in rich black cotton soils across Madhya Pradesh and Maharashtra, Indian Kabuli Chana is prized across GCC, North African, Mediterranean, and South Asian culinary markets for thin papery seed coats, mild nutty flavor, and uniform swelling after boiling. We supply precision-calibrated counts spanning bold 42/44 and 44/46 counts per ounce through 58/60 and 75/80 retail canning grades (7mm to 12mm).
+
+## Destoning & Trichromatic Optical Sorting
+- Field arrivals pass through vibrating scalpers, specific-gravity destoners, and trichromatic Sortex optical color sorters to achieve 99.0% to 99.5% purity while eliminating stained, broken, or insect-bored beans (< 1.0%).
+- Moisture is stabilized at max 10.0% to 11.0% with foreign matter capped under 0.2% for zero-loss long storage and uniform hydration in industrial hummus and canning facilities.
+- Third-party inspection agencies witness weight checks, fumigation certificates, and NPPO Phytosanitary clearances.
+
+## Export Bagging & Global Dispatch
+Packaged in custom buyer-stenciled 25kg or 50kg polypropylene or jute bags loading 24 MT per 20ft FCL container via Nhava Sheva and Mundra. Explore [Destination Market Compliance](/guides/indian-agro-export-destination-compliance-uae-eu-asean/), browse [Seeds & Pulses](/products/category/seeds-pulses/), or [request latest count pricing](/contact/?commodity=Kabuli%20Chana).

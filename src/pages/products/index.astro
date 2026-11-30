@@ -92,6 +92,42 @@ const breadcrumbSchema = {
       <h2 class="sr-only">All Agricultural Export Commodities</h2>
       <ProductGrid products={allProducts} />
 
+      <!-- Catalogue Export Standards & Technical Guides -->
+      <div class="mt-14 bg-white rounded-2xl border border-[#E8E5DC] shadow-sm p-6 sm:p-8 space-y-5">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#B69A63]/15 text-[#91753C] uppercase tracking-wider mb-1.5">
+              Export Trade Readiness
+            </span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-[#102C50]">
+              Indian Origin Verification, Processing &amp; Technical Buyer Guides
+            </h2>
+          </div>
+          <a href="/guides/" class="text-xs sm:text-sm font-bold text-[#102C50] hover:text-[#91753C] underline whitespace-nowrap">
+            Explore All Technical Export Guides &rarr;
+          </a>
+        </div>
+
+        <p class="text-sm text-slate-600 leading-relaxed">
+          Every commodity in our 26-product directory ships under documented Indian export frameworks including DGFT IEC, FSSAI safety compliance, NPPO Phytosanitary Certification, APEDA HortiNet orchard traceability, and Spices Board chemical residue screening. Consignments dispatch via JNPT (Nhava Sheva), Mundra Port, Hazira, Chennai, and air cargo gateways with third-party SGS or Intertek inspection witness options.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+          <a href="/guides/india-fob-cif-jnpt-mundra-reefer-export-guide/" class="p-4 rounded-xl bg-[#F8F7F3] border border-[#E8E5DC] hover:border-[#B69A63] transition-colors block">
+            <h3 class="font-bold text-[#102C50] text-sm mb-1">FOB, CIF &amp; Reefer Port Logistics</h3>
+            <p class="text-slate-600">Container payloads, +1°C–+13.5°C cold-chain protocols, and Incoterms 2020 documentation.</p>
+          </a>
+          <a href="/guides/indian-spices-asta-aflatoxin-compliance/" class="p-4 rounded-xl bg-[#F8F7F3] border border-[#E8E5DC] hover:border-[#B69A63] transition-colors block">
+            <h3 class="font-bold text-[#102C50] text-sm mb-1">Spices ASTA, Curcumin &amp; Aflatoxin</h3>
+            <p class="text-slate-600">Laboratory benchmarks for Teja S17 chilli, Salem turmeric, Sudan-free testing &amp; cryogenic milling.</p>
+          </a>
+          <a href="/guides/shankar-6-vs-bengal-deshi-cotton-export-guide/" class="p-4 rounded-xl bg-[#F8F7F3] border border-[#E8E5DC] hover:border-[#B69A63] transition-colors block">
+            <h3 class="font-bold text-[#102C50] text-sm mb-1">Shankar-6 vs. Bengal Deshi Cotton</h3>
+            <p class="text-slate-600">Technical staple length, micronaire, GPT tenacity, and 170 kg export bale stuffing specs.</p>
+          </a>
+        </div>
+      </div>
+
       <!-- Sourcing Assistance Card -->
       <div class="mt-16 p-8 rounded-2xl bg-white border border-[#E8E5DC] shadow-sm max-w-4xl mx-auto text-center space-y-4">
         <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-[#102C50] text-[#CBB482] uppercase tracking-wider">

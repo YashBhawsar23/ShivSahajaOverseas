@@ -5,6 +5,7 @@ import ProductCategoryNavigation from '../../../components/products/ProductCateg
 import ProductGrid from '../../../components/products/ProductGrid.astro';
 import JsonLd from '../../../components/seo/JsonLd.astro';
 import { categories, getProductsByCategory } from '../../../utils/products';
+import { CATEGORY_GUIDES } from '../../../utils/categoryGuides';
 import { SITE_CONFIG } from '../../../config/site';
 
 export async function getStaticPaths() {
@@ -16,6 +17,7 @@ export async function getStaticPaths() {
 
 const { category } = Astro.props;
 const products = await getProductsByCategory(category.id);
+const guide = CATEGORY_GUIDES[category.id];
 
 const itemListSchema = {
   '@context': 'https://schema.org',
@@ -101,6 +103,61 @@ const breadcrumbSchema = {
       <!-- Category Products Grid -->
       <h2 class="sr-only">{category.name} Varieties Available for Export</h2>
       <ProductGrid products={products} />
+
+      <!-- Category B2B Buyer & Sourcing Guide -->
+      <div class="mt-14 bg-white rounded-2xl border border-[#E8E5DC] shadow-sm p-6 sm:p-8 space-y-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#B69A63]/15 text-[#91753C] uppercase tracking-wider mb-2">
+              B2B Buyer Specification &amp; Procurement Guide
+            </span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-[#102C50]">
+              {guide.heading}
+            </h2>
+          </div>
+          <span class="text-xs font-mono font-semibold text-slate-500 bg-[#F8F7F3] px-3 py-1.5 rounded-lg border border-[#E8E5DC] whitespace-nowrap self-start">
+            {guide.hsChapters}
+          </span>
+        </div>
+
+        <p class="text-sm text-slate-600 leading-relaxed">
+          {guide.intro}
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div class="p-4 rounded-xl bg-[#F8F7F3] border border-[#E8E5DC] space-y-1.5">
+            <h3 class="text-sm font-bold text-[#102C50]">1. Origin Clusters &amp; Varieties</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">{guide.originSummary}</p>
+          </div>
+          <div class="p-4 rounded-xl bg-[#F8F7F3] border border-[#E8E5DC] space-y-1.5">
+            <h3 class="text-sm font-bold text-[#102C50]">2. Compliance &amp; Quality Testing</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">{guide.complianceSummary}</p>
+          </div>
+          <div class="p-4 rounded-xl bg-[#F8F7F3] border border-[#E8E5DC] space-y-1.5">
+            <h3 class="text-sm font-bold text-[#102C50]">3. Packaging &amp; Port Logistics</h3>
+            <p class="text-xs text-slate-600 leading-relaxed">{guide.logisticsSummary}</p>
+          </div>
+        </div>
+
+        <div class="pt-4 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs">
+            <span class="font-bold text-slate-500 uppercase tracking-wider text-[11px]">Key Commodities:</span>
+            {guide.featuredLinks.map((item) => (
+              <a href={item.href} class="font-semibold text-[#102C50] underline decoration-[#B69A63]/60 hover:text-[#91753C] transition-colors">
+                {item.label}
+              </a>
+            ))}
+          </div>
+          <div class="flex items-center gap-4 text-xs flex-shrink-0">
+            <a href="/certifications/" class="font-semibold text-slate-600 hover:text-[#102C50] underline">
+              Export Certifications
+            </a>
+            <a href={guide.relatedGuide.href} class="font-bold text-[#102C50] hover:text-[#91753C] underline whitespace-nowrap">
+              {guide.relatedGuide.label} &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
 
       <!-- Category Quick Contact Banner -->
       <div class="mt-16 p-8 rounded-2xl bg-white border border-[#E8E5DC] shadow-sm max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6">

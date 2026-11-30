@@ -24,5 +24,12 @@ seo:
   description: "B2B supply of fresh Indian tomatoes. Exported in temperature-controlled reefers at optimal harvest maturity for Middle East and Asian markets."
 ---
 
-## Packhouse Inspection
-Automated roller washing, sanitizing water rinse, gentle air-drying, and electronic weight-grading before boxing.
+## Polyhouse Cultivation & Turning-Stage Harvest
+Grown across drip-irrigated open fields and protected polyhouses in Maharashtra (Narayangaon/Nashik), Karnataka (Kolar), and Andhra Pradesh (Madanapalle), our export Round and Roma Plum Tomatoes are calibrated at 45mm to 65mm diameter and 4.5° to 5.5° Brix richness. Harvesting occurs strictly at Stage 3 (Breaker/Turning) through Stage 4 (Pink) maturity so firm pericarp walls withstand transit stacking while finishing uniform deep red upon port arrival.
+
+## Automated Packhouse Sanitizing & Sizing
+- Incoming crates move through automated chlorinated sanitizing roller washers, warm-air blowers, and electronic weight-sizing belts that separate cracks, sun-scald, or green shoulders.
+- Calibrated fruits layer cleanly inside reinforced 6kg or 10kg telescopic corrugated export boxes cushioned with perforated foam dividers.
+
+## Reefer Logistics & Export Availability
+40ft refrigerated containers stow 18 to 20 MT held cleanly at +10°C to +12°C for Gulf, Maldives, and South Asian supermarket supply chains. Read reefer handling tips in our [India Reefer Export Logistics Guide](/guides/india-fob-cif-jnpt-mundra-reefer-export-guide/), browse [Fresh Vegetables](/products/category/vegetables/), or [request current harvest quotes](/contact/?commodity=Fresh%20Tomatoes).

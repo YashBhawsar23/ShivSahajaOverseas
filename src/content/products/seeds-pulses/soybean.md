@@ -25,5 +25,12 @@ seo:
   description: "Exporting 100% non-GMO Indian yellow soybeans. High protein and oil content for soy food manufacturing, oil crushing, and commercial animal feed."
 ---
 
-## 100% Non-GMO Certified
-Tested via certified independent laboratories (SGS / Intertek) with Non-GMO PCR test reports provided with each ocean shipment.
+## Verified 100% Non-GMO Indian Soy Heritage
+India remains a premier global source of guaranteed non-genetically modified soybeans, free from biotech crop mixing across farming belts in Malwa (Madhya Pradesh) and Vidarbha (Maharashtra). Our bold, uniform yellow soybeans deliver minimum 38.0% to 40.0% dry-basis crude protein and 18.0% to 19.0% oil content, tailored directly for soy milk, organic tofu, lecithin refinement, textured vegetable protein (TVP), and European/Asian food manufacturers.
+
+## PCR Testing & Optical Purity Processing
+- Pre-shipment composite samples undergo mandatory PCR genetic screening by accredited labs (SGS, Intertek, or Eurofins) validating negative Non-GMO status on every vessel Bill of Lading.
+- Gravity separation and Sortex optical sorting cap moisture at max 11.0% and foreign matter at max 1.0% to protect clean bean color and hull integrity.
+
+## FCL Logistics & Packaging Formats
+Supplied cleanly in 50kg breathable PP sacks or 1 MT jumbo bulk tote bags at 24 MT MOQ per 20ft container through JNPT and Mundra ports. Browse [Seeds & Pulses](/products/category/seeds-pulses/), check our [Destination Compliance Guide](/guides/indian-agro-export-destination-compliance-uae-eu-asean/), or [request Non-GMO soybean quotes](/contact/?commodity=Non-GMO%20Soybean).

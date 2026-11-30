@@ -24,5 +24,13 @@ seo:
   description: "Exporting high brix Indian Sapota (Chikoo) from GI coastal zones. Sweet, caramel flavored fruit packed for international air and sea logistics."
 ---
 
-## Natural Post-Harvest Care
-Harvested at physiological maturity, de-latexed, gently brushed, and stored at +12°C to ensure an even ripening curve upon delivery.
+## Dahanu-Gholvad & Valsad Coastal GI Belt
+Harvested from established sapota orchards across India's renowned Dahanu-Gholvad (Maharashtra) and Valsad (Gujarat) coastal GI-tagged belt, Kalipatti Chikoo brings concentrated brown-sugar and malty flavor paired with 18.0° to 22.0° natural Brix sweetness. Mineral-rich coastal soils develop thin, spotless brown skin and delicate creamy texture prized by Asian ethnic retail chains across the Middle East, UK, and Singapore.
+
+## De-Latexing & Temperature-Regulated Care
+- Skilled pickers harvest mature-hard fruits intact, soaking stems cleanly to clear natural milky latex before gentle mechanical brushing removes skin scurf.
+- Fruit weights grade evenly (80g to 140g) into 3kg and 5kg perforated CFB export cartons lined with soft foam cushions or paper fill to eliminate impact bruising.
+- Controlled cold holding at +12°C pauses ripening during outbound air or short-sea voyages so consignments arrive firm and retail-ready.
+
+## Air Cargo & Container Routing
+Available in peak waves from October through May for flexible air parcels (from 1,000 kg MOQ) or +12°C 20ft ocean reefers from Nhava Sheva and Mundra. Explore [Fresh Fruits](/products/category/fruits/), review [Regulatory Certifications](/certifications/), or [request seasonal FOB rates](/contact/?commodity=Fresh%20Sapota%20Chikoo).

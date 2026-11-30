@@ -24,5 +24,13 @@ seo:
   description: "Authentic Indian Garam Masala export blend formulated with freshly roasted whole spices. Laboratory certified purity with custom bulk food service packaging."
 ---
 
-## Master Blend Formula
-Custom aromatic profiles tailored for institutional food service, restaurants, and retail supermarket repackers.
+## Authentic Slow-Roasted Culinary Spice Formulation
+Our export Garam Masala blends whole green and black cardamom, true cinnamon quills, cloves, cumin, black pepper, coriander seeds, nutmeg, mace, bay leaves, and star anise sourced directly from specialized southern and western Indian spice mandis. Spices are dry-roasted slowly in temperature-controlled batches to unlock caramel aromatic notes before ultra-fine 60-mesh cryogenic grinding.
+
+## Clean-Label Food Safety & Customization
+- 100% pure ground spice formula carrying zero MSG, fillers, anti-caking synthetics, or artificial coloring agents, maintained at max 8.5% moisture for extended flavor retention.
+- Tailored regional heat-and-aroma ratios can be custom-blended for hotel catering chains, industrial sauce/ready-meal factories, and private-label supermarket packers.
+- Full microbiological safety compliance (Salmonella, E. coli, yeast/mold) verified under FSSAI and Spices Board export checks.
+
+## Retail Pouch & Foodservice Bulk Packaging
+Supplied from 5 Metric Tons MOQ in nitrogen-flushed foil pouches (500g, 1kg, 5kg) or 25kg aroma-lock lined master cartons. Explore [Spices](/products/category/spices/), read our [Spice Purity & Aflatoxin Guide](/guides/indian-spices-asta-aflatoxin-compliance/), or [request sample dispatch](/contact/?commodity=Garam%20Masala).

@@ -24,5 +24,13 @@ seo:
   description: "Export quality Indian Bhagwa pomegranates from Solapur. Soft edible seeds, rich ruby-red arils, packed and shipped in CA temperature reefers."
 ---
 
-## Residue-Free Export Compliance
-Orchard-monitored through APEDA's HortiNet traceability system, ensuring total compliance with international MRL (Maximum Residue Limit) requirements.
+## Solapur & Nashik Orchard Quality
+Sourced from sun-drenched semi-arid horticultural belts in Solapur, Nashik, and Sangli (Maharashtra), our export Bhagwa pomegranates offer glossy saffron-crimson rinds paired with rich ruby arils, soft edible seeds, and balanced 15.0° to 17.5° Brix sweetness. Uniform size grading (200–250g, 250–300g, and 300–350g+) aligns cleanly with European supermarket and Gulf wholesale packhouse specifications.
+
+## APEDA HortiNet Traceability & Residue Screening
+- Participating farms register under APEDA's HortiNet traceability framework, supporting residue screening against EU, UK, and GCC Maximum Residue Limits (MRLs).
+- Automated packhouse lines air-wash fruits, sort out sunburned or split rinds, and nest each pomegranate in pulp-molded cavity trays inside 3.5 kg or 4.0 kg ventilated CFB boxes.
+- Pre-shipment inspections verify brix levels, aril coloration, weight tolerance, and NPPO Phytosanitary Certificates before dispatch.
+
+## Year-Round Reefer Shipping
+Pomegranates load cleanly at 4,400 boxes (~16 to 17 MT) per 40ft CA reefer container via JNPT Nhava Sheva under +5°C cold-chain settings. Review shipping terms in our [Reefer Export Logistics Guide](/guides/india-fob-cif-jnpt-mundra-reefer-export-guide/), check [Fresh Fruits](/products/category/fruits/), or [request CIF port quotes](/contact/?commodity=Fresh%20Bhagwa%20Pomegranate).

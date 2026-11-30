@@ -24,5 +24,13 @@ seo:
   description: "Export supply of premium combed and carded cotton slivers from India for high-end spinning mills and luxury textile manufacturing under CIF/FOB terms."
 ---
 
-## High Purity Fiber Processing
-Designed for automated spinning mills demanding consistent high speed without end-breakages.
+## High-Purity Fiber Combing Process
+Engineered for high-speed ring, rotor, and compact spinning mills, our Carded and Combed Cotton slivers eliminate short-fiber variation, seed coat fragments, and immature neps before yarn formation. Following thorough blowroom opening and carding, precision combing extracts 14% to 18% comber noils to produce parallelized fibers averaging 30mm to 32mm with an 84%+ uniformity index.
+
+## Spinning Consistency & Mill Quality Control
+- Exceptionally low nep count (under 80 per gram) reduces end-breakages during fine-count knitting and luxury woven shirting production.
+- Independent pre-shipment inspection confirms micronaire parity, zero foreign fiber contamination, and consistent silver cohesion.
+- Moisture-sealed protective cartons or high-density bump bales protect delicate fiber alignment across long ocean voyages.
+
+## Container Stuffing & Trade Terms
+Standard orders dispatch at ~14 MT per 20ft FCL container under buyer-specified FOB or CIF port delivery schedules with full phytosanitary clearance and Mill Test Reports. Compare raw bale alternatives in our [Cotton Export Guide](/guides/shankar-6-vs-bengal-deshi-cotton-export-guide/), browse [Cotton Commodities](/products/category/cotton/), or [inquire with our Trade Desk](/contact/?commodity=Carded%20and%20Combed%20Cotton).

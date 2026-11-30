@@ -7,31 +7,43 @@ const capabilities = [
     step: '01',
     title: 'Farmgate Direct Sourcing',
     desc: 'Contracted relationships with producer clusters and ginning units in Maharashtra, Gujarat, Madhya Pradesh, and Andhra Pradesh ensure authentic origin and consistent raw grade quality.',
+    href: '/products/',
+    linkLabel: 'Browse 26+ Commodities',
   },
   {
     step: '02',
     title: 'Sortex & Mechanical Cleaning',
     desc: 'State-of-the-art optical color sorters, gravity separators, and destoners eliminate foreign material, black kernels, and broken seeds to achieve up to 99.5% purity.',
+    href: '/products/category/seeds-pulses/',
+    linkLabel: 'Explore Sortex Pulses & Seeds',
   },
   {
     step: '03',
     title: 'Controlled Atmosphere Cold Chain',
     desc: 'Dedicated pre-cooling and temperature-regulated reefer container transport for delicate perishables (bananas, pomegranates, mangoes, chillies) preserving natural sugar brix and firmness.',
+    href: '/products/category/fruits/',
+    linkLabel: 'Explore Fresh Reefer Produce',
   },
   {
     step: '04',
     title: 'Multi-Modal Port Logistics',
     desc: 'Expedited container stuffing and vessel loading at prime western Indian container gateways: JNPT (Nhava Sheva), Mundra Port, and Hazira Port with real-time tracking.',
+    href: '/guides/india-fob-cif-jnpt-mundra-reefer-export-guide/',
+    linkLabel: 'Read JNPT & Mundra Export Guide',
   },
   {
     step: '05',
     title: 'Export Compliance & Documentation',
     desc: 'Full regulatory clearance: DGFT export documentation, APEDA / Spices Board phytosanitary certifications, Fumigation certificates, Non-GMO certificates, and SGS inspection reports.',
+    href: '/certifications/',
+    linkLabel: 'Review Export Credentials',
   },
   {
     step: '06',
     title: 'Customized B2B Packaging',
     desc: 'From 500g nitrogen-flushed retail pouches to 25kg/50kg PP/Jute bags, 1-ton jumbo bulk tote bags, and hydraulically pressed 170kg cotton bales with private label buyer stenciling.',
+    href: '/contact/',
+    linkLabel: 'Request Custom Packaging Quote',
   },
 ];
 ---
@@ -68,9 +80,14 @@ const capabilities = [
             </p>
           </div>
 
-          <div class="mt-6 pt-4 border-t border-slate-200/60 flex items-center gap-2 text-[11px] font-semibold text-slate-500">
-            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-            Verified Operational Standard
+          <div class="mt-6 pt-4 border-t border-slate-200/60 flex items-center justify-between gap-2 text-[11px] font-semibold">
+            <span class="inline-flex items-center gap-2 text-slate-500">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+              Verified Operational Standard
+            </span>
+            <a href={cap.href} class="text-[#102C50] hover:text-[#91753C] underline decoration-[#B69A63]/60 transition-colors">
+              {cap.linkLabel} &rarr;
+            </a>
           </div>
         </div>
       ))}
