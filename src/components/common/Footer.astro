@@ -23,6 +23,10 @@ const companyLinks = [
   { name: 'Export Buyer Guides', href: '/guides/' },
   { name: 'Trade Inquiries', href: '/contact/' },
 ];
+
+const developerWhatsappMessage =
+  'Hello Yash, I liked the website you developed and would want you to build my website.';
+const developerWhatsappUrl = `https://wa.me/918319557392?text=${encodeURIComponent(developerWhatsappMessage)}`;
 ---
 
 <footer class="site-footer bg-[#0A1C33] text-slate-300 border-t-2 border-[#B69A63]/30 pt-9 pb-24 lg:pt-16 lg:pb-12">
@@ -152,6 +156,22 @@ const companyLinks = [
         <span class="lg:hidden">&bull; Global B2B Trade</span>
         <span class="hidden lg:inline">Made for International B2B Trade</span>
       </div>
+    </div>
+
+    <!-- Developer Credit -->
+    <div class="mt-4 pt-3.5 border-t border-[#183B63]/60 text-center text-[11px] lg:text-xs text-slate-400">
+      <p>
+        Designed &amp; Developed by{' '}
+        <a
+          href={developerWhatsappUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Contact Yash Bhawsar on WhatsApp (+91 8319557392)"
+          class="text-[#CBB482] hover:text-white font-semibold underline decoration-[#B69A63]/50 hover:decoration-white underline-offset-2 transition-colors"
+        >
+          Yash Bhawsar
+        </a>
+      </p>
     </div>
   </Container>
 </footer>
