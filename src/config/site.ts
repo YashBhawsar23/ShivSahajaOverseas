@@ -142,7 +142,7 @@ export interface CertificateItem {
 export const CERTIFICATE_SLOTS: CertificateItem[] = [
   {
     id: 'dgft-iec',
-    slotNumber: '01',
+    slotNumber: '1',
     title: 'DGFT Importer-Exporter Code (IEC)',
     subtitle: 'IEC No: CMYPN3521R • Govt. of India',
     image: '/images/certificates/dgft-iec-certificate.webp',
@@ -150,7 +150,7 @@ export const CERTIFICATE_SLOTS: CertificateItem[] = [
   },
   {
     id: 'fssai-license',
-    slotNumber: '02',
+    slotNumber: '2',
     title: 'FSSAI Central License (Form C)',
     subtitle: 'License No: 11426999000622 • Exporter',
     image: '/images/certificates/fssai-central-license.webp',
@@ -158,7 +158,7 @@ export const CERTIFICATE_SLOTS: CertificateItem[] = [
   },
   {
     id: 'gst-registration',
-    slotNumber: '03',
+    slotNumber: '3',
     title: 'GST Registration (Form REG-06)',
     subtitle: 'GSTIN: 23CMYPN3521R1Z8 • Regular',
     image: '/images/certificates/gst-registration-certificate.webp',
@@ -166,7 +166,7 @@ export const CERTIFICATE_SLOTS: CertificateItem[] = [
   },
   {
     id: 'apeda-certificate',
-    slotNumber: '04',
+    slotNumber: '4',
     title: 'APEDA Registration',
     subtitle: 'Agricultural & Processed Food Products Export Development Authority',
     image: '',
@@ -174,7 +174,7 @@ export const CERTIFICATE_SLOTS: CertificateItem[] = [
   },
   {
     id: 'spices-board',
-    slotNumber: '05',
+    slotNumber: '5',
     title: 'SPICES BOARD Certification',
     subtitle: 'Spices Board of India Compliance Standards',
     image: '',
