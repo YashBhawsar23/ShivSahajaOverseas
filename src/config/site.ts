@@ -175,7 +175,7 @@ export const CERTIFICATE_SLOTS: CertificateItem[] = [
   {
     id: 'spices-board',
     slotNumber: '5',
-    title: 'SPICES BOARD Certification',
+    title: 'Spices Board of India Registration',
     subtitle: 'Spices Board of India Compliance Standards',
     image: '',
     alt: 'SPICES BOARD — Spices Board of India Compliance Standards Certificate — Shivsahaja Overseas',

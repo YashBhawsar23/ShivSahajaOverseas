@@ -5,7 +5,7 @@ import Button from '../common/Button.astro';
 const certifications = [
   {
     code: 'APEDA',
-    title: 'Agricultural & Processed Food Export Authority',
+    title: 'Agricultural & Processed Food Products Export Development Authority',
     authority: 'Ministry of Commerce & Industry, Govt. of India',
     desc: 'Compliance with export promotion standards, HortiNet farm traceability, and packaging protocols for agricultural commodities.',
     href: '/products/category/fruits/',
@@ -14,14 +14,14 @@ const certifications = [
   {
     code: 'FSSAI',
     title: 'Food Safety and Standards Authority of India',
-    authority: 'Ministry of Health and Family Welfare',
+    authority: 'Ministry of Health & Family Welfare, Govt. of India',
     desc: 'Adherence to comprehensive national food hygiene, physical-chemical purity limits, and sanitary manufacturing standards.',
     href: '/products/category/grains-flour/',
     linkLabel: 'Food Grains & Flour',
   },
   {
     code: 'SPICES BOARD',
-    title: 'Spices Board of India Compliance',
+    title: 'Spices Board of India',
     authority: 'Ministry of Commerce & Industry, Govt. of India',
     desc: 'Quality certification and mandatory testing for aflatoxins, pesticide residues, and adulterant screening across spice export batches.',
     href: '/products/category/spices/',
@@ -29,8 +29,8 @@ const certifications = [
   },
   {
     code: 'DGFT / IEC',
-    title: 'Import Export Code (IEC) Registration',
-    authority: 'Director General of Foreign Trade, India',
+    title: 'Importer-Exporter Code (IEC) Registration',
+    authority: 'Director General of Foreign Trade, Govt. of India',
     desc: 'Authorized international trade registration validating legal export status across all Indian maritime ports and airports.',
     href: '/about/',
     linkLabel: 'Corporate Profile',
@@ -62,7 +62,7 @@ const certifications = [
       {certifications.map((cert) => (
         <div class="p-6 rounded-2xl bg-white border border-[#E8E5DC] shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between group">
           <div>
-            <div class="w-12 h-12 rounded-xl bg-[#102C50] text-[#B69A63] font-bold text-xs flex items-center justify-center mb-4 tracking-wider group-hover:bg-[#183B63] transition-colors">
+            <div class="inline-flex items-center justify-center min-w-12 h-10 px-3.5 rounded-xl bg-[#102C50] text-[#CBB482] font-bold text-xs tracking-wider whitespace-nowrap text-center mb-4 group-hover:bg-[#183B63] transition-colors">
               {cert.code}
             </div>
 
