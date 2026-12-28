@@ -35,6 +35,16 @@ export const SITE_CONFIG = {
       ],
     },
   },
+
+  /**
+   * Verified Corporate Social Media & Direct Messaging Profiles
+   */
+  social: {
+    whatsapp:
+      'https://wa.me/919977028934?text=Hello%20Shivsahaja%20Overseas%2C%20I%20am%20interested%20in%20sourcing%20agricultural%20export%20commodities.%20Please%20share%20your%20product%20catalogue%20and%20price%20quotations.',
+    instagram: 'https://www.instagram.com/shivsahaja_overseas/',
+    linkedin: 'https://www.linkedin.com/company/shivsahaja-overseas/home/',
+  },
   
   /**
    * Business Operations Feature Flags
@@ -167,10 +177,10 @@ export const CERTIFICATE_SLOTS: CertificateItem[] = [
   {
     id: 'apeda-certificate',
     slotNumber: '4',
-    title: 'APEDA Registration',
-    subtitle: 'Agricultural & Processed Food Products Export Development Authority',
-    image: '',
-    alt: 'APEDA — Agricultural & Processed Food Products Export Development Authority Certificate — Shivsahaja Overseas',
+    title: 'APEDA Registration (RCMC)',
+    subtitle: 'Reg. No: RCMC/APEDA/37831/2026-2027 • Govt. of India',
+    image: '/images/certificates/apeda-rcmc-certificate.webp',
+    alt: 'APEDA Registration-Cum-Membership Certificate (RCMC/APEDA/37831/2026-2027) issued to Shivsahaja Overseas by the Agricultural and Processed Food Products Export Development Authority, Government of India',
   },
   {
     id: 'spices-board',

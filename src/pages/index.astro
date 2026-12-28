@@ -32,6 +32,7 @@ const organizationSchema = {
     'Raw Shankar-6 and Bengal Deshi Cotton Bales',
   ],
   address: getPostalAddressSchema(),
+  sameAs: [SITE_CONFIG.social.instagram, SITE_CONFIG.social.linkedin],
   contactPoint: {
     '@type': 'ContactPoint',
     telephone: SITE_CONFIG.contact.phone,

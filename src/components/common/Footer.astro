@@ -1,6 +1,7 @@
 ---
 import BrandLogo from './BrandLogo.astro';
 import Container from './Container.astro';
+import SocialLinks from './SocialLinks.astro';
 import { SITE_CONFIG } from '../../config/site';
 
 const currentYear = new Date().getFullYear();
@@ -56,6 +57,13 @@ const developerWhatsappUrl = `https://wa.me/918319557392?text=${encodeURICompone
           <p class="leading-relaxed">
             Registered under the Director General of Foreign Trade (DGFT), compliant with APEDA, Spices Board of India, and FSSAI export standards.
           </p>
+        </div>
+
+        <div class="pt-1.5 lg:pt-2 space-y-2">
+          <p class="text-[10px] lg:text-xs font-semibold uppercase tracking-wider text-[#CBB482]">
+            Connect With Us
+          </p>
+          <SocialLinks />
         </div>
       </div>
 

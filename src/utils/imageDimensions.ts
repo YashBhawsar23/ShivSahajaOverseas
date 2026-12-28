@@ -7,6 +7,7 @@ const KNOWN_IMAGE_DIMENSIONS: Record<string, ImageDimensions> = {
   '/images/about-produce.webp': { width: 853, height: 1024 },
   '/images/about/indian-spices-harvest.webp': { width: 800, height: 1000 },
   '/images/about/maritime-container-terminal.webp': { width: 1000, height: 1250 },
+  '/images/certificates/apeda-rcmc-certificate.webp': { width: 2200, height: 1562 },
   '/images/certificates/dgft-iec-certificate.webp': { width: 1785, height: 2550 },
   '/images/certificates/fssai-central-license.webp': { width: 1786, height: 2526 },
   '/images/certificates/gst-registration-certificate.webp': { width: 1785, height: 2526 },
