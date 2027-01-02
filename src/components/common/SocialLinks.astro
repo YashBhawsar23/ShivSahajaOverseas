@@ -12,19 +12,19 @@ const profiles = [
     name: 'WhatsApp',
     href: SITE_CONFIG.social.whatsapp,
     ariaLabel: `Chat on WhatsApp with Shivsahaja Overseas (${SITE_CONFIG.contact.phoneDisplay})`,
-    bgClass: 'bg-[#25D366] hover:bg-[#20bd5a]',
+    bgClass: 'bg-[#25D366] hover:shadow-[#25D366]/40',
   },
   {
     name: 'Instagram',
     href: SITE_CONFIG.social.instagram,
     ariaLabel: 'Follow Shivsahaja Overseas on Instagram (@shivsahaja.overseas)',
-    bgClass: 'bg-gradient-to-tr from-[#F58529] via-[#DD2A7B] to-[#8134AF] hover:brightness-110',
+    bgClass: 'bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] hover:shadow-[#dc2743]/40',
   },
   {
     name: 'LinkedIn',
     href: SITE_CONFIG.social.linkedin,
     ariaLabel: 'Connect with Shivsahaja Overseas on LinkedIn',
-    bgClass: 'bg-[#0A66C2] hover:bg-[#0958a8]',
+    bgClass: 'bg-[#0A66C2] hover:shadow-[#0A66C2]/40',
   },
 ] as const;
 ---
@@ -38,7 +38,7 @@ const profiles = [
       aria-label={item.ariaLabel}
       title={item.name}
       class:list={[
-        'w-10 h-10 rounded-xl inline-flex items-center justify-center text-white shadow-md ring-1 ring-[#B69A63]/50 hover:ring-2 hover:ring-[#CBB482] hover:-translate-y-0.5 hover:shadow-lg transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#CBB482]',
+        'w-11 h-11 rounded-full inline-flex items-center justify-center text-white shadow-md hover:scale-110 hover:shadow-lg transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#CBB482]',
         item.bgClass,
       ]}
     >

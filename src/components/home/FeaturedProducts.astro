@@ -28,58 +28,60 @@ const featuredProducts = await getFeaturedProducts(6);
     </div>
 
     <!-- Product Grid (Desktop Grid / Mobile Horizontal Carousel) -->
-    <ProductGrid
-      products={featuredProducts}
-      variant="minimal"
-      mobileCarousel={true}
-      id="featured-products-carousel"
-    />
+    <div class="relative">
+      <ProductGrid
+        products={featuredProducts}
+        variant="minimal"
+        mobileCarousel={true}
+        id="featured-products-carousel"
+      />
 
-    <!-- Mobile Carousel Navigation Controls -->
+      {featuredProducts.length > 1 && (
+        <>
+          <button
+            type="button"
+            id="featured-carousel-prev"
+            aria-label="Previous featured product"
+            class="hidden md:hidden absolute left-3 top-[38%] -translate-y-1/2 z-20 w-9 h-9 rounded-full bg-[#102C50]/55 backdrop-blur-md border border-white/25 items-center justify-center text-white shadow-sm hover:bg-[#B69A63] hover:text-[#102C50] active:bg-[#B69A63] active:text-[#102C50] transition-colors cursor-pointer"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            id="featured-carousel-next"
+            aria-label="Next featured product"
+            class="flex md:hidden absolute right-3 top-[38%] -translate-y-1/2 z-20 w-9 h-9 rounded-full bg-[#102C50]/55 backdrop-blur-md border border-white/25 items-center justify-center text-white shadow-sm hover:bg-[#B69A63] hover:text-[#102C50] active:bg-[#B69A63] active:text-[#102C50] transition-colors cursor-pointer"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </>
+      )}
+    </div>
+
+    <!-- Mobile Carousel Progress Indicator -->
     {featuredProducts.length > 1 && (
-      <div class="mt-5 flex items-center justify-center gap-4 md:hidden" aria-label="Featured products carousel controls">
-        <button
-          type="button"
-          id="featured-carousel-prev"
-          aria-label="Previous featured product"
-          disabled
-          class="w-10 h-10 rounded-full bg-white border border-[#E8E5DC] text-[#102C50] shadow-sm flex items-center justify-center hover:border-[#B69A63] hover:bg-[#102C50] hover:text-white transition-all cursor-pointer disabled:opacity-35 disabled:pointer-events-none flex-shrink-0"
-        >
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7" />
-          </svg>
-        </button>
-
-        <div class="flex flex-col items-center gap-1.5">
-          <div class="flex items-center gap-2" id="featured-carousel-dots" role="tablist" aria-label="Select featured commodity">
-            {featuredProducts.map((prod, idx) => (
-              <button
-                type="button"
-                data-carousel-dot={idx}
-                aria-label={`Show ${prod.data.name}`}
-                aria-current={idx === 0 ? 'true' : 'false'}
-                class:list={[
-                  'featured-carousel-dot h-2 rounded-full transition-all duration-300 cursor-pointer',
-                  idx === 0 ? 'w-6 bg-[#102C50]' : 'w-2 bg-[#B69A63]/40 hover:bg-[#B69A63]'
-                ]}
-              />
-            ))}
-          </div>
-          <span class="text-[11px] font-semibold text-slate-500 tracking-wide">
-            <span id="featured-carousel-index" class="font-bold text-[#102C50]">1</span> / {featuredProducts.length} &bull; Swipe or tap
-          </span>
+      <div class="mt-4 flex flex-col items-center gap-1.5 md:hidden" aria-label="Featured products carousel indicator">
+        <div class="flex items-center gap-2" id="featured-carousel-dots" role="tablist" aria-label="Select featured commodity">
+          {featuredProducts.map((prod, idx) => (
+            <button
+              type="button"
+              data-carousel-dot={idx}
+              aria-label={`Show ${prod.data.name}`}
+              aria-current={idx === 0 ? 'true' : 'false'}
+              class:list={[
+                'featured-carousel-dot h-2 rounded-full transition-all duration-300 cursor-pointer',
+                idx === 0 ? 'w-6 bg-[#102C50]' : 'w-2 bg-[#B69A63]/40 hover:bg-[#B69A63]'
+              ]}
+            />
+          ))}
         </div>
-
-        <button
-          type="button"
-          id="featured-carousel-next"
-          aria-label="Next featured product"
-          class="w-10 h-10 rounded-full bg-white border border-[#E8E5DC] text-[#102C50] shadow-sm flex items-center justify-center hover:border-[#B69A63] hover:bg-[#102C50] hover:text-white transition-all cursor-pointer disabled:opacity-35 disabled:pointer-events-none flex-shrink-0"
-        >
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7" />
-          </svg>
-        </button>
+        <span class="text-[11px] font-semibold text-slate-500 tracking-wide">
+          <span id="featured-carousel-index" class="font-bold text-[#102C50]">1</span> / {featuredProducts.length}
+        </span>
       </div>
     )}
   </Container>
@@ -106,8 +108,16 @@ const featuredProducts = await getFeaturedProducts(6);
     function updateControls(idx: number) {
       activeIndex = idx;
       if (indexEl) indexEl.textContent = String(idx + 1);
-      if (prevBtn) prevBtn.disabled = idx <= 0;
-      if (nextBtn) nextBtn.disabled = idx >= slides.length - 1;
+      if (prevBtn) {
+        const hidePrev = idx <= 0;
+        prevBtn.classList.toggle('hidden', hidePrev);
+        prevBtn.classList.toggle('flex', !hidePrev);
+      }
+      if (nextBtn) {
+        const hideNext = idx >= slides.length - 1;
+        nextBtn.classList.toggle('hidden', hideNext);
+        nextBtn.classList.toggle('flex', !hideNext);
+      }
 
       dots.forEach((dot, i) => {
         const isCurrent = i === idx;
