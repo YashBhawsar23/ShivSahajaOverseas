@@ -42,7 +42,7 @@ export const SITE_CONFIG = {
   social: {
     whatsapp:
       'https://wa.me/919977028934?text=Hello%20Shivsahaja%20Overseas%2C%20I%20am%20interested%20in%20sourcing%20agricultural%20export%20commodities.%20Please%20share%20your%20product%20catalogue%20and%20price%20quotations.',
-    instagram: 'https://www.instagram.com/shivsahaja_overseas/',
+    instagram: 'https://www.instagram.com/shivsahaja.overseas/',
     linkedin: 'https://www.linkedin.com/company/shivsahaja-overseas/home/',
   },
   
