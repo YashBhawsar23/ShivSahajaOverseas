@@ -52,19 +52,13 @@ const visibleCertificates = certificates.filter((cert) => Boolean(cert.image && 
               </div>
 
               {/* Frame Label Plate */}
-              <div class="pt-3 px-0.5 sm:flex-1 flex flex-col sm:justify-between">
-                <div>
-                  <h3 class="text-sm xl:text-[15px] font-bold text-[#102C50] leading-snug">
-                    {cert.title}
-                  </h3>
-                  <p class="text-[11px] text-slate-500 mt-0.5 font-medium leading-snug">
-                    {cert.subtitle}
-                  </p>
-                </div>
-
-                <div class="mt-2.5 pt-2 border-t border-slate-100 flex items-center justify-between text-[11px]">
-                  <span class="font-mono text-slate-400">#{cert.slotNumber}</span>
-                </div>
+              <div class="pt-3 px-0.5 sm:flex-1 flex flex-col">
+                <h3 class="text-sm xl:text-[15px] font-bold text-[#102C50] leading-snug">
+                  {cert.title}
+                </h3>
+                <p class="text-[11px] text-slate-500 mt-0.5 font-medium leading-snug">
+                  {cert.subtitle}
+                </p>
               </div>
             </article>
           ))}
