@@ -178,22 +178,16 @@ const breadcrumbSchema = {
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
         {values.map((val, idx) => (
-          <div class="p-6 rounded-2xl bg-white border border-[#E8E5DC] shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between">
-            <div>
-              <span class="text-xs font-bold text-[#B69A63] font-mono block mb-3 uppercase tracking-wider">
-                [ Value {idx + 1} ]
-              </span>
-              <h3 class="text-lg font-bold text-[#102C50] mb-2 leading-snug">
-                {val.title}
-              </h3>
-              <p class="text-xs text-slate-600 leading-relaxed">
-                {val.desc}
-              </p>
-            </div>
-            <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-1.5 text-[11px] font-semibold text-slate-400">
-              <span class="w-1.5 h-1.5 rounded-full bg-[#102C50]"></span>
-              Corporate Standard
-            </div>
+          <div class="p-6 rounded-2xl bg-white border border-[#E8E5DC] shadow-sm hover:shadow-lg transition-all duration-300">
+            <span class="text-xs font-bold text-[#B69A63] font-mono block mb-3 uppercase tracking-wider">
+              [ Value {idx + 1} ]
+            </span>
+            <h3 class="text-lg font-bold text-[#102C50] mb-2 leading-snug">
+              {val.title}
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              {val.desc}
+            </p>
           </div>
         ))}
       </div>
