@@ -60,15 +60,10 @@ const capabilities = [
       {capabilities.map((cap) => (
         <div class="p-7 rounded-2xl bg-[#F8F7F3] border border-[#E8E5DC] hover:border-[#B69A63] hover:shadow-xl transition-all duration-300 relative group flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <span class="text-2xl font-black text-[#B69A63] font-mono group-hover:scale-110 transition-transform">
+            <div class="mb-4">
+              <span class="inline-block text-2xl font-black text-[#B69A63] font-mono group-hover:scale-110 transition-transform">
                 {cap.step}
               </span>
-              <div class="w-8 h-8 rounded-lg bg-white border border-[#E8E5DC] flex items-center justify-center text-[#102C50] group-hover:bg-[#102C50] group-hover:text-white transition-colors">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                </svg>
-              </div>
             </div>
 
             <h3 class="text-xl font-bold text-[#102C50] group-hover:text-[#B69A63] transition-colors leading-snug">

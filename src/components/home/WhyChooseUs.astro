@@ -4,18 +4,22 @@ import Button from '../common/Button.astro';
 
 const advantages = [
   {
+    tag: 'Quality',
     title: 'Zero Compromise On Quality',
     desc: 'Every consignment is pre-inspected by accredited third-party surveyors (SGS, Intertek, Geo-Chem). We test for pesticide residues, aflatoxins, moisture thresholds, and genetic purity.',
   },
   {
+    tag: 'Logistics',
     title: 'Strategic Port Proximity',
     desc: 'Located with direct transit access to India’s major western ports (JNPT, Mundra, and Hazira), minimizing inland transit times and port demurrage risks.',
   },
   {
+    tag: 'Trade Terms',
     title: 'Flexible International Incoterms',
     desc: 'We support FOB, CIF, CFR, and DAP delivery terms with clear freight rate benchmarking and transparent ocean carrier selections.',
   },
   {
+    tag: 'Support',
     title: 'Customer-Centric Account Execution',
     desc: 'You receive dedicated trade desk updates, real-time container stuffing photographs, sample retention records, and seamless shipping document delivery.',
   },
@@ -60,10 +64,10 @@ const advantages = [
 
       <!-- Right Feature Cards -->
       <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
-        {advantages.map((adv, idx) => (
+        {advantages.map((adv) => (
           <div class="p-6 rounded-2xl bg-[#183B63]/40 border border-slate-700 hover:border-[#B69A63] transition-all duration-300 space-y-3">
-            <span class="text-xs font-bold text-[#B69A63] uppercase tracking-wider block font-mono">
-              [ {idx + 1} / Advantage ]
+            <span class="text-xs font-bold text-[#B69A63] uppercase tracking-wider block">
+              {adv.tag}
             </span>
             <h3 class="text-lg font-bold text-white leading-snug">
               {adv.title}

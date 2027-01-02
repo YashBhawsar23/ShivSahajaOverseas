@@ -39,9 +39,9 @@ const enrichedCategories = categories.map((cat) => {
       id="category-grid-carousel"
       class="flex flex-nowrap overflow-x-auto snap-x snap-mandatory scroll-smooth gap-4 pt-1 pb-3 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden sm:grid sm:grid-cols-2 lg:grid-cols-3 sm:gap-8 sm:overflow-visible sm:p-0"
     >
-      {enrichedCategories.map((cat) => (
-        <a
-          href={`/products/category/${cat.id}/`}
+      {enrichedCategories.map((cat, idx) => (
+        <div
+          data-category-slide
           class="group relative h-80 w-full flex-shrink-0 snap-center sm:w-auto sm:flex-shrink rounded-2xl overflow-hidden border border-[#E8E5DC] shadow-sm hover:shadow-2xl transition-all duration-500 flex flex-col justify-end p-6"
         >
           <!-- Background Image with Zoom -->
@@ -56,16 +56,44 @@ const enrichedCategories = categories.map((cat) => {
           <!-- Gradient Darkness -->
           <div class="absolute inset-0 bg-gradient-to-t from-[#102C50] via-[#102C50]/60 to-transparent group-hover:from-[#0A1C33] group-hover:via-[#102C50]/80 transition-colors"></div>
 
+          <!-- Full-card clickable link -->
+          <a
+            href={`/products/category/${cat.id}/`}
+            aria-label={`View ${cat.name} (${cat.count} varieties)`}
+            class="absolute inset-0 z-10"
+          ></a>
+
+          <!-- Mobile In-Card Prev / Next Arrows -->
+          {idx > 0 && (
+            <button
+              type="button"
+              data-category-card-prev={idx}
+              aria-label="Previous product category"
+              class="flex sm:hidden absolute left-3 top-1/2 -translate-y-1/2 z-20 w-9 h-9 rounded-full bg-white/20 backdrop-blur-md items-center justify-center text-white hover:bg-[#B69A63] hover:text-[#102C50] active:bg-[#B69A63] active:text-[#102C50] transition-colors cursor-pointer"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7" />
+              </svg>
+            </button>
+          )}
+          {idx < enrichedCategories.length - 1 && (
+            <button
+              type="button"
+              data-category-card-next={idx}
+              aria-label="Next product category"
+              class="flex sm:hidden absolute right-3 top-1/2 -translate-y-1/2 z-20 w-9 h-9 rounded-full bg-white/20 backdrop-blur-md items-center justify-center text-white hover:bg-[#B69A63] hover:text-[#102C50] active:bg-[#B69A63] active:text-[#102C50] transition-colors cursor-pointer"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+          )}
+
           <!-- Content overlay -->
-          <div class="relative z-10 text-white space-y-2">
-            <div class="flex items-center justify-between">
-              <span class="text-xs font-bold text-[#CBB482] uppercase tracking-wider bg-[#102C50]/80 px-2.5 py-1 rounded backdrop-blur-sm border border-[#B69A63]/30">
+          <div class="relative z-20 text-white space-y-2 pointer-events-none">
+            <div>
+              <span class="inline-block text-xs font-bold text-[#CBB482] uppercase tracking-wider bg-[#102C50]/80 px-2.5 py-1 rounded backdrop-blur-sm border border-[#B69A63]/30">
                 {cat.count} Varieties
-              </span>
-              <span class="flex sm:hidden w-8 h-8 rounded-full bg-white/20 backdrop-blur-md items-center justify-center text-white group-hover:bg-[#B69A63] group-hover:text-[#102C50] transition-colors" aria-hidden="true">
-                <svg class="w-4 h-4 transform group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7" />
-                </svg>
               </span>
             </div>
 
@@ -77,55 +105,30 @@ const enrichedCategories = categories.map((cat) => {
               {cat.description}
             </p>
           </div>
-        </a>
+        </div>
       ))}
     </div>
 
-    <!-- Mobile Carousel Navigation Controls -->
+    <!-- Mobile Carousel Progress Indicator -->
     {enrichedCategories.length > 1 && (
-      <div class="mt-5 flex items-center justify-center gap-4 sm:hidden" aria-label="Product categories carousel controls">
-        <button
-          type="button"
-          id="category-carousel-prev"
-          aria-label="Previous product category"
-          disabled
-          class="w-10 h-10 rounded-full bg-white border border-[#E8E5DC] text-[#102C50] shadow-sm flex items-center justify-center hover:border-[#B69A63] hover:bg-[#102C50] hover:text-white transition-all cursor-pointer disabled:opacity-35 disabled:pointer-events-none flex-shrink-0"
-        >
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7" />
-          </svg>
-        </button>
-
-        <div class="flex flex-col items-center gap-1.5">
-          <div class="flex items-center gap-2" id="category-carousel-dots" role="tablist" aria-label="Select product category">
-            {enrichedCategories.map((cat, idx) => (
-              <button
-                type="button"
-                data-category-dot={idx}
-                aria-label={`Show ${cat.name}`}
-                aria-current={idx === 0 ? 'true' : 'false'}
-                class:list={[
-                  'category-carousel-dot h-2 rounded-full transition-all duration-300 cursor-pointer',
-                  idx === 0 ? 'w-6 bg-[#102C50]' : 'w-2 bg-[#B69A63]/40 hover:bg-[#B69A63]'
-                ]}
-              />
-            ))}
-          </div>
-          <span class="text-[11px] font-semibold text-slate-500 tracking-wide">
-            <span id="category-carousel-index" class="font-bold text-[#102C50]">1</span> / {enrichedCategories.length} &bull; Swipe or tap
-          </span>
+      <div class="mt-4 flex flex-col items-center gap-1.5 sm:hidden" aria-label="Product categories carousel indicator">
+        <div class="flex items-center gap-2" id="category-carousel-dots" role="tablist" aria-label="Select product category">
+          {enrichedCategories.map((cat, idx) => (
+            <button
+              type="button"
+              data-category-dot={idx}
+              aria-label={`Show ${cat.name}`}
+              aria-current={idx === 0 ? 'true' : 'false'}
+              class:list={[
+                'category-carousel-dot h-2 rounded-full transition-all duration-300 cursor-pointer',
+                idx === 0 ? 'w-6 bg-[#102C50]' : 'w-2 bg-[#B69A63]/40 hover:bg-[#B69A63]'
+              ]}
+            />
+          ))}
         </div>
-
-        <button
-          type="button"
-          id="category-carousel-next"
-          aria-label="Next product category"
-          class="w-10 h-10 rounded-full bg-white border border-[#E8E5DC] text-[#102C50] shadow-sm flex items-center justify-center hover:border-[#B69A63] hover:bg-[#102C50] hover:text-white transition-all cursor-pointer disabled:opacity-35 disabled:pointer-events-none flex-shrink-0"
-        >
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7" />
-          </svg>
-        </button>
+        <span class="text-[11px] font-semibold text-slate-500 tracking-wide">
+          <span id="category-carousel-index" class="font-bold text-[#102C50]">1</span> / {enrichedCategories.length}
+        </span>
       </div>
     )}
   </Container>
@@ -134,13 +137,11 @@ const enrichedCategories = categories.map((cat) => {
 <script>
   function setupCategoryCarousel() {
     const track = document.getElementById('category-grid-carousel');
-    const prevBtn = document.getElementById('category-carousel-prev') as HTMLButtonElement | null;
-    const nextBtn = document.getElementById('category-carousel-next') as HTMLButtonElement | null;
     const indexEl = document.getElementById('category-carousel-index');
     const dots = Array.from(document.querySelectorAll<HTMLButtonElement>('.category-carousel-dot'));
 
     if (!track || track.dataset.carouselBound === 'true') return;
-    const slides = Array.from(track.querySelectorAll<HTMLElement>(':scope > a'));
+    const slides = Array.from(track.querySelectorAll<HTMLElement>(':scope > [data-category-slide]'));
     if (slides.length <= 1) return;
 
     track.dataset.carouselBound = 'true';
@@ -152,8 +153,6 @@ const enrichedCategories = categories.map((cat) => {
     function updateControls(idx: number) {
       activeIndex = idx;
       if (indexEl) indexEl.textContent = String(idx + 1);
-      if (prevBtn) prevBtn.disabled = idx <= 0;
-      if (nextBtn) nextBtn.disabled = idx >= slides.length - 1;
 
       dots.forEach((dot, i) => {
         const isCurrent = i === idx;
@@ -232,8 +231,25 @@ const enrichedCategories = categories.map((cat) => {
       { passive: true }
     );
 
-    prevBtn?.addEventListener('click', () => goToSlide(activeIndex - 1));
-    nextBtn?.addEventListener('click', () => goToSlide(activeIndex + 1));
+    const cardPrevBtns = Array.from(track.querySelectorAll<HTMLButtonElement>('[data-category-card-prev]'));
+    cardPrevBtns.forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const idx = Number(btn.dataset.categoryCardPrev ?? activeIndex);
+        goToSlide(idx - 1);
+      });
+    });
+
+    const cardNextBtns = Array.from(track.querySelectorAll<HTMLButtonElement>('[data-category-card-next]'));
+    cardNextBtns.forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const idx = Number(btn.dataset.categoryCardNext ?? activeIndex);
+        goToSlide(idx + 1);
+      });
+    });
 
     dots.forEach((dot, idx) => {
       dot.addEventListener('click', () => goToSlide(idx));
